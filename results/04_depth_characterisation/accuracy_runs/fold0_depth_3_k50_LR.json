@@ -1,0 +1,1 @@
+{"fold": 0, "method": "depth_3", "k": 50, "clf": "LR", "balanced_accuracy": 0.7894413087140778, "macro_f1": 0.7406493699822655, "seconds": 1.6998414993286133}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper whose analyses you use, and this repository."
+title: "quality-aware-boruta: quality-aware hybrid Boruta gene selection for TCGA RNA-seq"
+type: software
+authors:
+  - family-names: Chowdhury
+    given-names: Tareque Mohmud
+    affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh"
+    email: tareque@iut-dhaka.edu
+  - family-names: Kamal
+    given-names: Abu Raihan Mostofa
+    affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh"
+repository-code: "https://github.com/tmccse/quality-aware-boruta"
+license: MIT
+version: "1.0"
+keywords:
+  - Boruta
+  - feature selection
+  - RNA-seq
+  - TCGA
+  - random forest
+  - cancer classification
+preferred-citation:
+  type: article
+  title: "Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification"
+  authors:
+    - family-names: Chowdhury
+      given-names: Tareque Mohmud
+    - family-names: Kamal
+      given-names: Abu Raihan Mostofa
+  year: 2026
+  journal: "arXiv preprint"
+  notes: "arXiv identifier to be added after posting"

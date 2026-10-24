@@ -1,0 +1,1 @@
+{"fold": 0, "gene_set": "q0.4_s0", "k": 200, "clf": "LR", "balanced_accuracy": 0.9224503774233287, "macro_f1": 0.9083647748925866, "ba_high_quality": 0.92620077905037, "ba_low_quality": 0.9204073282215954}

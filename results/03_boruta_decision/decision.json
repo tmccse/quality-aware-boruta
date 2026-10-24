@@ -1,0 +1,8 @@
+{
+  "J_seed": 0.8924976088618655,
+  "J_depth": 0.5282852133161309,
+  "difference": 0.36421239554573454,
+  "lower_in_all_folds": true,
+  "most_stable": "depth None",
+  "outcome": "B: depth effect is real, aggregate not most stable -> reframe Paper 1 as a characterisation study"
+}

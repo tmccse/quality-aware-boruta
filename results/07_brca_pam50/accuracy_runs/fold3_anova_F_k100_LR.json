@@ -1,0 +1,1 @@
+{"fold": 3, "method": "anova_F", "k": 100, "clf": "LR", "balanced_accuracy": 0.9168356374807989, "macro_f1": 0.8783109650049765}

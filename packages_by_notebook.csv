@@ -1,0 +1,11 @@
+package,version,notebooks
+joblib,1.6.0,03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb; 08_Permutation-importance_second_cross_validation.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+lightgbm,4.7.0,03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb
+matplotlib,3.10.9,02_cohort_qc_splits.ipynb; 03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 09_Figures_and_results.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+numpy,2.2.6,02_cohort_qc_splits.ipynb; 03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb; 08_Permutation-importance_second_cross_validation.ipynb; 09_Figures_and_results.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+pandas,2.3.3,01_tcga_download_v2.ipynb; 02_cohort_qc_splits.ipynb; 03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb; 08_Permutation-importance_second_cross_validation.ipynb; 09_Figures_and_results.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+pyarrow,25.0.1,01_tcga_download_v2.ipynb; 02_cohort_qc_splits.ipynb
+requests,2.32.5,01_tcga_download_v2.ipynb; 07_second_dataset_brca_pam50.ipynb
+scikit-learn,1.7.2,02_cohort_qc_splits.ipynb; 03_boruta_decision_point.ipynb; 04_characterization.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb; 08_Permutation-importance_second_cross_validation.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+scipy,1.15.3,03_boruta_decision_point.ipynb; 05_quality-aware_hybrid_selector.ipynb; 06_final_hybrid_selector.ipynb; 07_second_dataset_brca_pam50.ipynb; 08_Permutation-importance_second_cross_validation.ipynb; 10_boruta_depth_effect_sample_size.ipynb
+tqdm,4.70.1,01_tcga_download_v2.ipynb; 02_cohort_qc_splits.ipynb
