@@ -1,4 +1,4 @@
-# downloaded and processed expression data (recreated by notebooks 01, 02, 13 and 14)
+# downloaded and processed expression data (recreated by notebooks 01 and 02)
 data/
 *.npy
 *.npz
@@ -7,7 +7,7 @@ data/
 *.h5ad
 *.pkl
 
-# cached model probabilities and per-run Boruta files (recreated by the notebooks)
+# per-run Boruta files and caches (recreated by the notebooks)
 results/**/probas/
 results/**/runs/
 results/**/runs_*/
@@ -32,3 +32,6 @@ venv/
 # operating system
 .DS_Store
 Thumbs.db
+
+# local helper, not part of the repository
+prepare_repo.py
