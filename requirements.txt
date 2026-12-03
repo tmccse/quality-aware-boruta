@@ -1,9 +1,10 @@
 # Python 3.10.12
-# collected from 10 notebooks by collect_requirements.py
+# collected from the 11 notebooks' imports
 joblib==1.6.0
 lightgbm==4.7.0
 matplotlib==3.10.9
 numpy==2.2.6
+openpyxl==3.1.5
 pandas==2.3.3
 pyarrow==25.0.1
 requests==2.32.5

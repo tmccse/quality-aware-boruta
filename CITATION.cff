@@ -22,7 +22,7 @@ keywords:
   - cancer classification
 preferred-citation:
   type: article
-  title: "Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification"
+  title: "Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Feature Selection for High-Dimensional RNA-Seq Classification"
   authors:
     - family-names: Chowdhury
       given-names: Tareque Mohmud
@@ -30,4 +30,7 @@ preferred-citation:
       given-names: Abu Raihan Mostofa
   year: 2026
   journal: "arXiv preprint"
-  notes: "arXiv identifier to be added after posting"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.33307"
+  url: "https://arxiv.org/abs/2610.33307"

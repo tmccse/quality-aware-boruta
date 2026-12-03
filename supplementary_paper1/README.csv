@@ -1,0 +1,31 @@
+"Supplementary Data, Paper 1"
+Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification
+""
+S1_samples: every tumour sample considered (one per patient). label = cancer type (TCGA project);
+  label_fine = stratum used for splitting (ESCA split by histology); n_detected = genes with TPM > 1;
+  qc_flag = loose 3-MAD flags (kept); exclude = True for the 19 samples removed by the strict rule;
+  set = dev (development) or test (locked test set).
+"S2_cv_folds: aliquot, set, repeat (0-2) and fold (0-4) of the 3 x 5-fold CV; repeat 0 = main"
+"  experiments, repeat 1 = replication check; test samples have repeat = fold = -1."
+"S3_genes: GENCODE v36 gene identifiers, names, gene types and the four RNA categories used."
+S4_rank_<task>_<pipeline>: final rankings fitted on all development samples (unlimited depth unless
+  the name says otherwise; three seeds). Rows in rank order; the top K rows form each panel.
+"S5_test_<task>_pred: predicted class per test sample for every evaluated panel, with the true label."
+"S5_test_<task>_metrics: balanced accuracy (95% bootstrap CI), macro-F1 and accuracy per panel."
+S5_test_<task>_recall: per-class recall per panel. Each test set was opened once.
+""
+Sheets:
+"S1_samples: 10,488 rows x 12 columns"
+"S2_cv_folds: 27,268 rows x 4 columns"
+"S3_genes: 60,660 rows x 4 columns"
+"S4_rank_pancancer_baseline: 3,001 rows x 6 columns"
+"S4_rank_pancancer_final: 3,000 rows x 6 columns"
+"S4_rank_pam50_baseline: 3,000 rows x 7 columns"
+"S4_rank_pam50_depth5: 3,000 rows x 7 columns"
+"S4_rank_pam50_final: 3,000 rows x 7 columns"
+"S5_test_pancancer_pred: 2,095 rows x 10 columns"
+S5_test_pancancer_metrics: 12 rows x 12 columns
+S5_test_pancancer_recall: 33 rows x 10 columns
+S5_test_pam50_pred: 184 rows x 13 columns
+S5_test_pam50_metrics: 22 rows x 11 columns
+S5_test_pam50_recall: 5 rows x 13 columns

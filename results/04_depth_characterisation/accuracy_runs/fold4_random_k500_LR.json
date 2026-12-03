@@ -1,1 +1,0 @@
-{"fold": 4, "method": "random", "k": 500, "clf": "LR", "balanced_accuracy": 0.9159894689833994, "macro_f1": 0.9165741764384732, "seconds": 5.598827600479126}

@@ -33,5 +33,18 @@ venv/
 .DS_Store
 Thumbs.db
 
-# local helper, not part of the repository
+
+# release helpers, kept outside the repository
 prepare_repo.py
+collect_requirements.py
+packages_by_notebook.csv
+
+# per-fit accuracy caches (resume files; their values are in the accuracy CSVs)
+results/**/accuracy_runs/
+# draft plots superseded by results/figures_paper1/
+results/04_depth_characterisation/figure_depth_main.*
+results/04_depth_characterisation/accuracy_by_depth.png
+results/04_depth_characterisation/depth_curve.png
+# cohort tables used only by the follow-up study
+supplementary_data/early_stage_candidates.csv
+supplementary_data/normal_samples.csv
