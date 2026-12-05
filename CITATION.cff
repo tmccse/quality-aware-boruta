@@ -12,7 +12,9 @@ authors:
     affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh"
 repository-code: "https://github.com/tmccse/quality-aware-boruta"
 license: MIT
-version: "1.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.24868917"
+date-released: "2026-12-05"
 keywords:
   - Boruta
   - feature selection
