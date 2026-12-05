@@ -1,0 +1,37 @@
+{
+  "rule1_primary": {
+    "gap_depth5_200": 0.5545,
+    "ci_200": [
+      0.5439,
+      0.5664
+    ],
+    "gap_depth5_50": 0.4681,
+    "result": "PERSISTS at 200 iterations"
+  },
+  "rule2_curve": {
+    "vanish_depth_50": "20",
+    "vanish_depth_200": "20",
+    "result": "transition UNCHANGED (within one step)"
+  },
+  "rule3_depth10": {
+    "seed_J_200": {
+      "8": 0.9053,
+      "10": 0.8655,
+      "15": 0.9075
+    },
+    "result": "depth 10 still least reproducible"
+  },
+  "reproduction_check_passed": true,
+  "complete_depths": [
+    "3",
+    "5",
+    "8",
+    "10",
+    "15",
+    "20",
+    "25",
+    "30",
+    "unlimited"
+  ],
+  "date": "2026-12-05"
+}
