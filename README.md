@@ -75,7 +75,7 @@ The data remain subject to the terms of their providers.
 
 ## Citation
 
-Please cite the paper (see `CITATION.cff`). The archived release of this repository can be cited by its Zenodo DOI: [Zenodo DOI].
+Please cite the paper (see `CITATION.cff`). The archived release of this repository can be cited by its Zenodo DOI: [10.5281/zenodo.24868917](https://doi.org/10.5281/zenodo.24868917).
 
 ## Related repository
 
