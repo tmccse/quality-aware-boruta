@@ -11,3 +11,4 @@ requests==2.32.5
 scikit-learn==1.7.2
 scipy==1.15.3
 tqdm==4.70.1
+boruta==0.4.3
