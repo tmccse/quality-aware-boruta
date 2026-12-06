@@ -1,0 +1,90 @@
+{
+  "T1_coupling": {
+    "jaccard_mean": 0.9922,
+    "result": "not a coupling artefact"
+  },
+  "T2_purity_TCGA": {
+    "kept_share": 1.0,
+    "ci": [
+      0.9997,
+      1.0
+    ],
+    "result": "not explained by purity"
+  },
+  "T3_proliferation_TCGA": {
+    "kept_share": 0.9388,
+    "ci": [
+      0.9348,
+      0.9426
+    ],
+    "result": "not explained by proliferation"
+  },
+  "T3_proliferation_SCANB": {
+    "kept_share": 0.9994,
+    "ci": [
+      0.9976,
+      0.9998
+    ],
+    "result": "not explained by proliferation"
+  },
+  "library_size": {
+    "flagged_with_|r_lib|>0.3": 0.0005,
+    "corr_rq_rlib": 0.5007
+  },
+  "flagged_share": {
+    "TCGA": 0.3021,
+    "SCAN-B": 0.155
+  },
+  "sample_level": [
+    {
+      "cohort": "TCGA",
+      "covariate": "log_libsize",
+      "n": 8374,
+      "within_class_r_with_log_detected": 0.0347,
+      "ci_low": 0.0133,
+      "ci_high": 0.0562
+    },
+    {
+      "cohort": "TCGA",
+      "covariate": "prolif",
+      "n": 8374,
+      "within_class_r_with_log_detected": 0.1753,
+      "ci_low": 0.1544,
+      "ci_high": 0.1961
+    },
+    {
+      "cohort": "TCGA",
+      "covariate": "purity",
+      "n": 7528,
+      "within_class_r_with_log_detected": -0.0036,
+      "ci_low": -0.0262,
+      "ci_high": 0.0191
+    },
+    {
+      "cohort": "SCAN-B",
+      "covariate": "prolif",
+      "n": 3273,
+      "within_class_r_with_log_detected": 0.0015,
+      "ci_low": -0.0328,
+      "ci_high": 0.0358
+    },
+    {
+      "cohort": "SCAN-B",
+      "covariate": "nhg_num",
+      "n": 3212,
+      "within_class_r_with_log_detected": -0.0402,
+      "ci_low": -0.0747,
+      "ci_high": -0.0055
+    },
+    {
+      "cohort": "SCAN-B",
+      "covariate": "ki67_num",
+      "n": 1550,
+      "within_class_r_with_log_detected": 0.014,
+      "ci_low": -0.0359,
+      "ci_high": 0.0638
+    }
+  ],
+  "detected_count_recomputed_agreement": 1.0,
+  "date": "2026-12-07"
+}
