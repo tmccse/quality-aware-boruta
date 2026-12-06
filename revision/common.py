@@ -47,7 +47,7 @@ def load_cohort():
     for f in range(s["fold"].max() + 1):
         val = {row_of[a] for a in s.loc[s["fold"] == f, "aliquot"]}
         train_rows.append(np.array([r for r in dev_rows if r not in val]))
-        val_rows.append(np.array(sorted(val)))
+        val_rows.append(np.array([r for r in dev_rows if r in val]))   # dev samples only, as notebooks 03-05
     return samples, genes, y_all, train_rows, val_rows
 
 

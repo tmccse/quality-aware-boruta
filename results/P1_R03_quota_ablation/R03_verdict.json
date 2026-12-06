@@ -1,0 +1,331 @@
+{
+  "candidate_check_passed": true,
+  "accuracy_check_passed": true,
+  "complete_pipelines": [
+    "A_quota",
+    "B_quota_q0.3",
+    "C_plain",
+    "D_plain_q0.3"
+  ],
+  "ranking_shift": [
+    {
+      "pipeline": "C_plain",
+      "reference": "A_quota",
+      "shift_top500": 0.1584,
+      "ci_low": 0.1466,
+      "ci_high": 0.1699,
+      "seed_J": 0.9214,
+      "cross_J": 0.763
+    },
+    {
+      "pipeline": "D_plain_q0.3",
+      "reference": "B_quota_q0.3",
+      "shift_top500": 0.2709,
+      "ci_low": 0.2606,
+      "ci_high": 0.2845,
+      "seed_J": 0.9144,
+      "cross_J": 0.6435
+    },
+    {
+      "pipeline": "B_quota_q0.3",
+      "reference": "A_quota",
+      "shift_top500": 0.1382,
+      "ci_low": 0.1316,
+      "ci_high": 0.145,
+      "seed_J": 0.9205,
+      "cross_J": 0.7823
+    },
+    {
+      "pipeline": "D_plain_q0.3",
+      "reference": "C_plain",
+      "shift_top500": 0.2055,
+      "ci_low": 0.1893,
+      "ci_high": 0.2222,
+      "seed_J": 0.9144,
+      "cross_J": 0.7089
+    }
+  ],
+  "key_comparisons": [
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "val_share_|r_q|>0.3",
+      "clf": "",
+      "k": "",
+      "diff": 0.0008,
+      "ci_low": -0.0028,
+      "ci_high": 0.0044,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "share_mRNA",
+      "clf": "",
+      "k": "",
+      "diff": 0.0128,
+      "ci_low": 0.01,
+      "ci_high": 0.016,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "share_other",
+      "clf": "",
+      "k": "",
+      "diff": 0.0036,
+      "ci_low": -0.0004,
+      "ci_high": 0.0076,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 50,
+      "diff": 0.0027,
+      "ci_low": -0.0041,
+      "ci_high": 0.0093,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 100,
+      "diff": 0.0036,
+      "ci_low": -0.0001,
+      "ci_high": 0.0079,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 50,
+      "diff": 0.0106,
+      "ci_low": 0.006,
+      "ci_high": 0.0153,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, no filter (C - A)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 100,
+      "diff": 0.0033,
+      "ci_low": -0.0007,
+      "ci_high": 0.0072,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "val_share_|r_q|>0.3",
+      "clf": "",
+      "k": "",
+      "diff": 0.0016,
+      "ci_low": -0.0012,
+      "ci_high": 0.0044,
+      "claimed": false
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "share_mRNA",
+      "clf": "",
+      "k": "",
+      "diff": 0.0264,
+      "ci_low": 0.0196,
+      "ci_high": 0.032,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "share_other",
+      "clf": "",
+      "k": "",
+      "diff": 0.0256,
+      "ci_low": 0.0204,
+      "ci_high": 0.0304,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 50,
+      "diff": 0.0058,
+      "ci_low": 0.0016,
+      "ci_high": 0.0099,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 100,
+      "diff": -0.0056,
+      "ci_low": -0.0118,
+      "ci_high": -0.0001,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 50,
+      "diff": -0.0121,
+      "ci_low": -0.0222,
+      "ci_high": -0.0024,
+      "claimed": true
+    },
+    {
+      "comparison": "Q1 quotas, with filter (D - B)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 100,
+      "diff": -0.015,
+      "ci_low": -0.0182,
+      "ci_high": -0.0117,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "val_share_|r_q|>0.3",
+      "clf": "",
+      "k": "",
+      "diff": -0.0404,
+      "ci_low": -0.0428,
+      "ci_high": -0.038,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "share_mRNA",
+      "clf": "",
+      "k": "",
+      "diff": -0.0356,
+      "ci_low": -0.0408,
+      "ci_high": -0.0296,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "share_other",
+      "clf": "",
+      "k": "",
+      "diff": 0.0096,
+      "ci_low": 0.0052,
+      "ci_high": 0.0156,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 50,
+      "diff": 0.0018,
+      "ci_low": -0.004,
+      "ci_high": 0.0077,
+      "claimed": false
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 100,
+      "diff": 0.0028,
+      "ci_low": -0.0018,
+      "ci_high": 0.0075,
+      "claimed": false
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 50,
+      "diff": 0.0198,
+      "ci_low": 0.0126,
+      "ci_high": 0.0274,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter with quotas (B - A, published)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 100,
+      "diff": 0.0061,
+      "ci_low": 0.0036,
+      "ci_high": 0.0088,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "val_share_|r_q|>0.3",
+      "clf": "",
+      "k": "",
+      "diff": -0.0396,
+      "ci_low": -0.0428,
+      "ci_high": -0.0364,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "share_mRNA",
+      "clf": "",
+      "k": "",
+      "diff": -0.022,
+      "ci_low": -0.0244,
+      "ci_high": -0.0196,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "share_other",
+      "clf": "",
+      "k": "",
+      "diff": 0.0316,
+      "ci_low": 0.0256,
+      "ci_high": 0.0356,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 50,
+      "diff": 0.0049,
+      "ci_low": 0.001,
+      "ci_high": 0.0083,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "balanced_accuracy",
+      "clf": "LR",
+      "k": 100,
+      "diff": -0.0064,
+      "ci_low": -0.0107,
+      "ci_high": -0.002,
+      "claimed": true
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 50,
+      "diff": -0.003,
+      "ci_low": -0.0061,
+      "ci_high": 0.0007,
+      "claimed": false
+    },
+    {
+      "comparison": "Q2 filter without quotas (D - C)",
+      "measure": "balanced_accuracy",
+      "clf": "GBM",
+      "k": 100,
+      "diff": -0.0122,
+      "ci_low": -0.0182,
+      "ci_high": -0.0064,
+      "claimed": true
+    }
+  ],
+  "date": "2026-12-06"
+}
