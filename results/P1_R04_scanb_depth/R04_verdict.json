@@ -1,0 +1,78 @@
+{
+  "median_realised_depth": 22.5,
+  "caps": [
+    4,
+    5,
+    8,
+    11,
+    14,
+    17,
+    20
+  ],
+  "rule1_effect_by_cap": [
+    {
+      "cap": 4,
+      "gap_top500": 0.1121,
+      "ci_low": 0.1034,
+      "ci_high": 0.1205,
+      "effect_present": true
+    },
+    {
+      "cap": 5,
+      "gap_top500": 0.0496,
+      "ci_low": 0.0374,
+      "ci_high": 0.0629,
+      "effect_present": false
+    },
+    {
+      "cap": 8,
+      "gap_top500": -0.0015,
+      "ci_low": -0.0112,
+      "ci_high": 0.0082,
+      "effect_present": false
+    },
+    {
+      "cap": 11,
+      "gap_top500": 0.0076,
+      "ci_low": 0.0,
+      "ci_high": 0.0145,
+      "effect_present": false
+    },
+    {
+      "cap": 14,
+      "gap_top500": 0.0023,
+      "ci_low": -0.0064,
+      "ci_high": 0.0123,
+      "effect_present": false
+    },
+    {
+      "cap": 17,
+      "gap_top500": -0.0002,
+      "ci_low": -0.0106,
+      "ci_high": 0.0103,
+      "effect_present": false
+    },
+    {
+      "cap": 20,
+      "gap_top500": -0.0016,
+      "ci_low": -0.0098,
+      "ci_high": 0.0076,
+      "effect_present": false
+    }
+  ],
+  "rule2_cap_at_0.76D_safe": true,
+  "rule2_caps_judged": [
+    17,
+    20
+  ],
+  "rule3_quality_share_diff_q_minus_base": [
+    -0.172,
+    -0.1812,
+    -0.1652
+  ],
+  "quality_share": {
+    "base": 0.232,
+    "q": 0.06
+  },
+  "date": "2026-12-07"
+}
