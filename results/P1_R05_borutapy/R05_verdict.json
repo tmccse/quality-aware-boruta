@@ -1,0 +1,53 @@
+{
+  "versions": {
+    "boruta": "0.4.3",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6"
+  },
+  "comparison": [
+    {
+      "depth": "5",
+      "ours_seed_J_min": 0.832,
+      "ours_seed_J_mean": 0.8502,
+      "borutapy_seed_J_mean": 0.833,
+      "ours_vs_borutapy_J_same_seed": 0.835,
+      "ours_vs_borutapy_J_all_pairs": 0.8355,
+      "equivalent": true
+    },
+    {
+      "depth": "unlimited",
+      "ours_seed_J_min": 0.9517,
+      "ours_seed_J_mean": 0.9544,
+      "borutapy_seed_J_mean": 0.9546,
+      "ours_vs_borutapy_J_same_seed": 0.9547,
+      "ours_vs_borutapy_J_all_pairs": 0.9561,
+      "equivalent": true
+    },
+    {
+      "depth": "3",
+      "ours_seed_J_min": 0.8075,
+      "ours_seed_J_mean": 0.8277,
+      "borutapy_seed_J_mean": 0.8046,
+      "ours_vs_borutapy_J_same_seed": 0.8202,
+      "ours_vs_borutapy_J_all_pairs": 0.815,
+      "equivalent": true
+    }
+  ],
+  "depth_effect": [
+    {
+      "implementation": "ours",
+      "J_depth5_vs_unlimited": 0.2646,
+      "seed_J_depth5": 0.8502,
+      "confirmed_depth5": 444.0,
+      "confirmed_unlimited": 1659.0
+    },
+    {
+      "implementation": "borutapy",
+      "J_depth5_vs_unlimited": 0.2703,
+      "seed_J_depth5": 0.833,
+      "confirmed_depth5": 457.0,
+      "confirmed_unlimited": 1663.3333
+    }
+  ],
+  "date": "2026-12-07"
+}
