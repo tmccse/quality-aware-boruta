@@ -1,0 +1,19 @@
+{
+  "D1_removed_are_stronger_discriminators": {
+    "folds": 5,
+    "met": true,
+    "median_F_pct_removed": 0.9667,
+    "median_F_pct_replacements": 0.9206
+  },
+  "D2_cost_from_losing_these_genes_by_K": {
+    "50": false,
+    "100": false,
+    "200": false
+  },
+  "removed_per_fold_in_top50_100_200": {
+    "removed_in_top50": 14.2,
+    "removed_in_top100": 28.8,
+    "removed_in_top200": 55.2
+  },
+  "date": "2026-12-07"
+}
