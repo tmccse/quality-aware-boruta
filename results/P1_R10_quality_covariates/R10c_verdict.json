@@ -1,0 +1,23 @@
+{
+  "check_vs_R03": {
+    "fits": 30,
+    "max_diff": 1.1102230246251565e-16
+  },
+  "D1_removed_are_stronger_discriminators": {
+    "folds": 5,
+    "met": true,
+    "median_F_pct_removed": 0.9862,
+    "median_F_pct_replacements": 0.9197
+  },
+  "D2_cost_from_losing_these_genes_by_K": {
+    "50": false,
+    "100": false,
+    "200": false
+  },
+  "removed_per_fold_in_top50_100_200": {
+    "removed_in_top50": 0.8,
+    "removed_in_top100": 3.2,
+    "removed_in_top200": 6.2
+  },
+  "date": "2026-12-07"
+}
