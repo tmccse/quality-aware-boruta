@@ -1,0 +1,117 @@
+{
+  "rule1_core_acts_like_depth": {
+    "msl5": {
+      "gap": -0.0012,
+      "ci": [
+        -0.0077,
+        0.0055
+      ],
+      "acts_like_depth": false
+    },
+    "msl25": {
+      "gap": 0.033,
+      "ci": [
+        0.0207,
+        0.0417
+      ],
+      "acts_like_depth": false
+    },
+    "mln32": {
+      "gap": 0.0919,
+      "ci": [
+        0.0825,
+        0.101
+      ],
+      "acts_like_depth": true
+    },
+    "mln256": {
+      "gap": 0.0014,
+      "ci": [
+        -0.0035,
+        0.0068
+      ],
+      "acts_like_depth": false
+    }
+  },
+  "rule2_depth5_gap_by_leaf_size": {
+    "msl5": {
+      "gap_depth5": 0.4744,
+      "ci": [
+        0.4626,
+        0.4872
+      ],
+      "result": "met"
+    },
+    "msl25": {
+      "gap_depth5": 0.4709,
+      "ci": [
+        0.4607,
+        0.4796
+      ],
+      "result": "met"
+    }
+  },
+  "rule3_transition_follows_realised_depth": {
+    "msl5": {
+      "median_realised_depth": 28.0,
+      "band": [
+        16.8,
+        21.3
+      ],
+      "judged_caps": [
+        {
+          "cap": 5,
+          "expected": "> 0.02",
+          "gap": 0.4744
+        },
+        {
+          "cap": 10,
+          "expected": "> 0.02",
+          "gap": 0.1861
+        },
+        {
+          "cap": 15,
+          "expected": "> 0.02",
+          "gap": 0.1175
+        },
+        {
+          "cap": 25,
+          "expected": "<= 0.02",
+          "gap": -0.0027
+        }
+      ],
+      "result": "met"
+    },
+    "msl25": {
+      "median_realised_depth": 23.0,
+      "band": [
+        13.8,
+        17.5
+      ],
+      "judged_caps": [
+        {
+          "cap": 5,
+          "expected": "> 0.02",
+          "gap": 0.4709
+        },
+        {
+          "cap": 10,
+          "expected": "> 0.02",
+          "gap": 0.1755
+        },
+        {
+          "cap": 20,
+          "expected": "<= 0.02",
+          "gap": -0.0021
+        },
+        {
+          "cap": 25,
+          "expected": "<= 0.02",
+          "gap": 0.0014
+        }
+      ],
+      "result": "met"
+    }
+  },
+  "date": "2026-12-06"
+}
