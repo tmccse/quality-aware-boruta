@@ -130,5 +130,87 @@
       "coverage": 0.953
     }
   ],
-  "date": "2026-12-07"
+  "date": "2026-12-07",
+  "audit": {
+    "claims_by_source": {
+      "R03": {
+        "boot only": 20,
+        "holds": 16
+      },
+      "R04": {
+        "boot only": 5,
+        "holds": 3
+      },
+      "R10b SCAN-B": {
+        "boot only": 5,
+        "holds": 1
+      },
+      "R10d PAM50": {
+        "boot only": 2,
+        "holds": 0
+      },
+      "R11": {
+        "boot only": 14,
+        "holds": 15
+      }
+    },
+    "R04_gap_t": [
+      {
+        "cap": 4,
+        "gap": 0.1121,
+        "t_lo": 0.1011,
+        "t_hi": 0.1231,
+        "folds_positive": 5,
+        "effect_present_t": true
+      },
+      {
+        "cap": 5,
+        "gap": 0.0496,
+        "t_lo": 0.0326,
+        "t_hi": 0.0665,
+        "folds_positive": 5,
+        "effect_present_t": false
+      },
+      {
+        "cap": 8,
+        "gap": -0.0015,
+        "t_lo": -0.0144,
+        "t_hi": 0.0113,
+        "folds_positive": 2,
+        "effect_present_t": false
+      },
+      {
+        "cap": 11,
+        "gap": 0.0076,
+        "t_lo": 0.0006,
+        "t_hi": 0.0146,
+        "folds_positive": 4,
+        "effect_present_t": false
+      },
+      {
+        "cap": 14,
+        "gap": 0.0023,
+        "t_lo": -0.0088,
+        "t_hi": 0.0134,
+        "folds_positive": 2,
+        "effect_present_t": false
+      },
+      {
+        "cap": 17,
+        "gap": -0.0002,
+        "t_lo": -0.0117,
+        "t_hi": 0.0112,
+        "folds_positive": 2,
+        "effect_present_t": false
+      },
+      {
+        "cap": 20,
+        "gap": -0.0016,
+        "t_lo": -0.013,
+        "t_hi": 0.0097,
+        "folds_positive": 1,
+        "effect_present_t": false
+      }
+    ]
+  }
 }
