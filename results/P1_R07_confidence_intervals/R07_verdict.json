@@ -1,0 +1,134 @@
+{
+  "rule1_depth_effect": {
+    "pan_cancer_claimed_depths": [
+      "3",
+      "5",
+      "8",
+      "10",
+      "15"
+    ],
+    "pan_cancer_gap_depth5": [
+      0.4681,
+      0.4528,
+      0.4817,
+      0.4457,
+      0.4905
+    ],
+    "pam50_claimed": {
+      "200": [
+        "3"
+      ],
+      "500": [
+        "3"
+      ]
+    },
+    "nb03_decision_measure": {
+      "difference": 0.36421239554573454,
+      "boot_ci": [
+        0.3545299755010809,
+        0.3722632250258632
+      ],
+      "t_ci": [
+        0.35075987865167524,
+        0.37766491243979383
+      ],
+      "min_fold": 0.34688757739842146
+    }
+  },
+  "rule2_phi_differences_claimed": [
+    {
+      "cohort": "pan-cancer",
+      "top_k": 500,
+      "comparison": "3 minus unlimited",
+      "diff": -0.0508
+    },
+    {
+      "cohort": "pan-cancer",
+      "top_k": 500,
+      "comparison": "5 minus unlimited",
+      "diff": -0.0363
+    },
+    {
+      "cohort": "pan-cancer",
+      "top_k": 500,
+      "comparison": "8 minus unlimited",
+      "diff": -0.0305
+    },
+    {
+      "cohort": "pan-cancer",
+      "top_k": 500,
+      "comparison": "10 minus unlimited",
+      "diff": -0.0421
+    },
+    {
+      "cohort": "pan-cancer",
+      "top_k": 500,
+      "comparison": "aggregate 5/15/unl minus unlimited",
+      "diff": -0.0389
+    },
+    {
+      "cohort": "BRCA PAM50",
+      "top_k": 500,
+      "comparison": "q0.3 unlimited minus unlimited",
+      "diff": -0.0081
+    }
+  ],
+  "rule3_accuracy": {
+    "n_comparisons": 200,
+    "claimed": 68,
+    "claimed_not_robust": 34
+  },
+  "rule4_seeds": {
+    "5": {
+      "gap_3": 0.4681,
+      "ci_3": [
+        0.4528,
+        0.4817
+      ],
+      "gap_5": 0.4722,
+      "subsets_all_pass": true,
+      "subset_gap_range": [
+        0.467,
+        0.4765
+      ],
+      "three_seeds_suffice": true
+    },
+    "15": {
+      "gap_3": 0.1208,
+      "ci_3": [
+        0.1047,
+        0.1379
+      ],
+      "gap_5": 0.1236,
+      "subsets_all_pass": true,
+      "subset_gap_range": [
+        0.1202,
+        0.127
+      ],
+      "three_seeds_suffice": true
+    }
+  },
+  "calibration": [
+    {
+      "quantity": "phi (5 selections)",
+      "interval": "Nogueira asymptotic",
+      "coverage": 0.732
+    },
+    {
+      "quantity": "phi (5 selections)",
+      "interval": "jackknife-t (4 df)",
+      "coverage": 0.968
+    },
+    {
+      "quantity": "mean of 5 fold values",
+      "interval": "fold bootstrap (percentile)",
+      "coverage": 0.825
+    },
+    {
+      "quantity": "mean of 5 fold values",
+      "interval": "t (4 df)",
+      "coverage": 0.953
+    }
+  ],
+  "date": "2026-12-07"
+}

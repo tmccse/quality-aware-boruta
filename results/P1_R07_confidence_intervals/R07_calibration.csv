@@ -1,0 +1,5 @@
+quantity,interval,coverage
+phi (5 selections),Nogueira asymptotic,0.7316666666666667
+phi (5 selections),jackknife-t (4 df),0.9683333333333334
+mean of 5 fold values,fold bootstrap (percentile),0.825
+mean of 5 fold values,t (4 df),0.9533333333333334
