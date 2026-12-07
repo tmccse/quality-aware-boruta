@@ -1,0 +1,451 @@
+{
+  "rule_a_same_19_exclusions": false,
+  "sensitivity": [
+    {
+      "aliquot": "TCGA-EB-A553-01A-12R-A27Q-07",
+      "label": "SKCM",
+      "set": "dev",
+      "n_detected": 11238,
+      "rule": "(a) development only, by type",
+      "status": "no longer excluded",
+      "pct_of_type_median": 69.90110095167009
+    },
+    {
+      "aliquot": "TCGA-06-0176-01A-02R-A96R-41",
+      "label": "GBM",
+      "set": "test",
+      "n_detected": 13291,
+      "rule": "(b) development only, pooled",
+      "status": "no longer excluded",
+      "pct_of_type_median": 67.31665316045381
+    },
+    {
+      "aliquot": "TCGA-06-0197-01A-02R-A96R-41",
+      "label": "GBM",
+      "set": "dev",
+      "n_detected": 13507,
+      "rule": "(b) development only, pooled",
+      "status": "no longer excluded",
+      "pct_of_type_median": 68.41065640194489
+    },
+    {
+      "aliquot": "TCGA-12-5301-01A-01R-A96T-41",
+      "label": "GBM",
+      "set": "dev",
+      "n_detected": 12751,
+      "rule": "(b) development only, pooled",
+      "status": "no longer excluded",
+      "pct_of_type_median": 64.58164505672609
+    },
+    {
+      "aliquot": "TCGA-2Y-A9H1-01A-11R-A38B-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11590,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 82.455890722823
+    },
+    {
+      "aliquot": "TCGA-BA-A6DA-01A-31R-A31N-07",
+      "label": "HNSC",
+      "set": "dev",
+      "n_detected": 12006,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 76.35461714576444
+    },
+    {
+      "aliquot": "TCGA-BF-A5ER-01A-12R-A27Q-07",
+      "label": "SKCM",
+      "set": "dev",
+      "n_detected": 11643,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 72.42022765441314
+    },
+    {
+      "aliquot": "TCGA-CC-5259-01A-31R-A213-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 10955,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 77.93824701195219
+    },
+    {
+      "aliquot": "TCGA-CC-A123-01A-11R-A131-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11804,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 83.97837222538418
+    },
+    {
+      "aliquot": "TCGA-D3-A5GT-01A-12R-A311-07",
+      "label": "SKCM",
+      "set": "dev",
+      "n_detected": 11975,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 74.48528954406916
+    },
+    {
+      "aliquot": "TCGA-DA-A3F2-06A-11R-A20F-07",
+      "label": "SKCM",
+      "set": "test",
+      "n_detected": 11721,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 72.90539279716366
+    },
+    {
+      "aliquot": "TCGA-DD-A3A2-01A-11R-A213-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11486,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 81.71599317017643
+    },
+    {
+      "aliquot": "TCGA-DD-A3A4-01A-11R-A22L-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11947,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 84.9957313602732
+    },
+    {
+      "aliquot": "TCGA-DD-AADN-01A-11R-A41C-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11975,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 85.19493454752418
+    },
+    {
+      "aliquot": "TCGA-DD-AADS-01A-11R-A41C-07",
+      "label": "LIHC",
+      "set": "test",
+      "n_detected": 11024,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 78.429140580535
+    },
+    {
+      "aliquot": "TCGA-DD-AADU-01A-11R-A41C-07",
+      "label": "LIHC",
+      "set": "test",
+      "n_detected": 11649,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 82.87564029595902
+    },
+    {
+      "aliquot": "TCGA-DD-AAEB-01A-11R-A41C-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11684,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 83.12464428002276
+    },
+    {
+      "aliquot": "TCGA-DD-AAEI-01A-11R-A41C-07",
+      "label": "LIHC",
+      "set": "test",
+      "n_detected": 11990,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 85.30165054069437
+    },
+    {
+      "aliquot": "TCGA-EB-A5SF-01A-11R-A311-07",
+      "label": "SKCM",
+      "set": "dev",
+      "n_detected": 11449,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 71.21353486346955
+    },
+    {
+      "aliquot": "TCGA-ER-A194-01A-11R-A18U-07",
+      "label": "SKCM",
+      "set": "dev",
+      "n_detected": 11832,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 73.59582011569323
+    },
+    {
+      "aliquot": "TCGA-ES-A2HS-01A-11R-A180-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11911,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 84.73961297666477
+    },
+    {
+      "aliquot": "TCGA-ES-A2HT-01A-12R-A180-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11159,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 79.38958451906659
+    },
+    {
+      "aliquot": "TCGA-F2-6880-01A-11R-2156-07",
+      "label": "PAAD",
+      "set": "dev",
+      "n_detected": 12300,
+      "rule": "(b) development only, pooled",
+      "status": "no longer excluded",
+      "pct_of_type_median": 69.52294822518652
+    },
+    {
+      "aliquot": "TCGA-G3-A3CJ-01A-11R-A213-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 11679,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 83.08907228229937
+    },
+    {
+      "aliquot": "TCGA-KL-8326-01A-11R-2315-07",
+      "label": "KICH",
+      "set": "dev",
+      "n_detected": 11921,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 82.97487297278485
+    },
+    {
+      "aliquot": "TCGA-KL-8327-01A-11R-2315-07",
+      "label": "KICH",
+      "set": "dev",
+      "n_detected": 11220,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 78.09563583211526
+    },
+    {
+      "aliquot": "TCGA-KO-8409-01A-11R-2315-07",
+      "label": "KICH",
+      "set": "test",
+      "n_detected": 11822,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 82.28579383308971
+    },
+    {
+      "aliquot": "TCGA-OR-A5JI-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11919,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 78.53330697766357
+    },
+    {
+      "aliquot": "TCGA-OR-A5K3-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11602,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 76.44462014890954
+    },
+    {
+      "aliquot": "TCGA-OR-A5K8-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11991,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 79.00770903340582
+    },
+    {
+      "aliquot": "TCGA-OR-A5LA-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11321,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 74.59313434802662
+    },
+    {
+      "aliquot": "TCGA-OR-A5LD-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11718,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 77.20893457204981
+    },
+    {
+      "aliquot": "TCGA-OR-A5LN-01A-11R-A29S-07",
+      "label": "ACC",
+      "set": "dev",
+      "n_detected": 11306,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 74.49430058641366
+    },
+    {
+      "aliquot": "TCGA-V4-A9E5-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 11418,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 81.36825227151256
+    },
+    {
+      "aliquot": "TCGA-V4-A9E9-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "test",
+      "n_detected": 11062,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 78.83128451808302
+    },
+    {
+      "aliquot": "TCGA-V4-A9EA-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 10567,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 75.3037591305897
+    },
+    {
+      "aliquot": "TCGA-V4-A9EC-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 11811,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 84.16889363976483
+    },
+    {
+      "aliquot": "TCGA-V4-A9ET-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 11880,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 84.66060929983966
+    },
+    {
+      "aliquot": "TCGA-V4-A9EY-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 10245,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 73.00908605024051
+    },
+    {
+      "aliquot": "TCGA-VD-AA8N-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 11929,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 85.00979868163192
+    },
+    {
+      "aliquot": "TCGA-VD-AA8Q-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 10878,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 77.52004275788349
+    },
+    {
+      "aliquot": "TCGA-WC-A885-01A-11R-A405-07",
+      "label": "UVM",
+      "set": "dev",
+      "n_detected": 11743,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 83.68430429360413
+    },
+    {
+      "aliquot": "TCGA-WX-AA47-01A-11R-A39D-07",
+      "label": "LIHC",
+      "set": "dev",
+      "n_detected": 10829,
+      "rule": "(b) development only, pooled",
+      "status": "newly excluded",
+      "pct_of_type_median": 77.04183266932272
+    }
+  ],
+  "rules": [
+    {
+      "rule": "published (all tumours, by type)",
+      "excluded": 19,
+      "dev": 16,
+      "test": 3,
+      "same_as_published": 19,
+      "newly_excluded": 0,
+      "no_longer_excluded": 0
+    },
+    {
+      "rule": "(a) development only, by type",
+      "excluded": 18,
+      "dev": 15,
+      "test": 3,
+      "same_as_published": 18,
+      "newly_excluded": 0,
+      "no_longer_excluded": 1
+    },
+    {
+      "rule": "(b) development only, pooled",
+      "excluded": 53,
+      "dev": 45,
+      "test": 8,
+      "same_as_published": 15,
+      "newly_excluded": 38,
+      "no_longer_excluded": 4
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "pct_of_median": 0.6,
+      "excluded_a": 1,
+      "excluded_published_ref": 1
+    },
+    {
+      "pct_of_median": 0.65,
+      "excluded_a": 5,
+      "excluded_published_ref": 5
+    },
+    {
+      "pct_of_median": 0.7,
+      "excluded_a": 18,
+      "excluded_published_ref": 19
+    },
+    {
+      "pct_of_median": 0.75,
+      "excluded_a": 40,
+      "excluded_published_ref": 40
+    },
+    {
+      "pct_of_median": 0.8,
+      "excluded_a": 73,
+      "excluded_published_ref": 75
+    }
+  ],
+  "excluded_share_correct": 0.941,
+  "test_accuracy_change_max_abs": 0.0004,
+  "date": "2026-12-07"
+}

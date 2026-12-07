@@ -1,0 +1,44 @@
+aliquot,label,set,n_detected,rule,status,pct_of_type_median
+TCGA-EB-A553-01A-12R-A27Q-07,SKCM,dev,11238,"(a) development only, by type",no longer excluded,69.90110095167009
+TCGA-06-0176-01A-02R-A96R-41,GBM,test,13291,"(b) development only, pooled",no longer excluded,67.31665316045381
+TCGA-06-0197-01A-02R-A96R-41,GBM,dev,13507,"(b) development only, pooled",no longer excluded,68.41065640194489
+TCGA-12-5301-01A-01R-A96T-41,GBM,dev,12751,"(b) development only, pooled",no longer excluded,64.58164505672609
+TCGA-2Y-A9H1-01A-11R-A38B-07,LIHC,dev,11590,"(b) development only, pooled",newly excluded,82.455890722823
+TCGA-BA-A6DA-01A-31R-A31N-07,HNSC,dev,12006,"(b) development only, pooled",newly excluded,76.35461714576444
+TCGA-BF-A5ER-01A-12R-A27Q-07,SKCM,dev,11643,"(b) development only, pooled",newly excluded,72.42022765441314
+TCGA-CC-5259-01A-31R-A213-07,LIHC,dev,10955,"(b) development only, pooled",newly excluded,77.93824701195219
+TCGA-CC-A123-01A-11R-A131-07,LIHC,dev,11804,"(b) development only, pooled",newly excluded,83.97837222538418
+TCGA-D3-A5GT-01A-12R-A311-07,SKCM,dev,11975,"(b) development only, pooled",newly excluded,74.48528954406916
+TCGA-DA-A3F2-06A-11R-A20F-07,SKCM,test,11721,"(b) development only, pooled",newly excluded,72.90539279716366
+TCGA-DD-A3A2-01A-11R-A213-07,LIHC,dev,11486,"(b) development only, pooled",newly excluded,81.71599317017643
+TCGA-DD-A3A4-01A-11R-A22L-07,LIHC,dev,11947,"(b) development only, pooled",newly excluded,84.9957313602732
+TCGA-DD-AADN-01A-11R-A41C-07,LIHC,dev,11975,"(b) development only, pooled",newly excluded,85.19493454752418
+TCGA-DD-AADS-01A-11R-A41C-07,LIHC,test,11024,"(b) development only, pooled",newly excluded,78.429140580535
+TCGA-DD-AADU-01A-11R-A41C-07,LIHC,test,11649,"(b) development only, pooled",newly excluded,82.87564029595902
+TCGA-DD-AAEB-01A-11R-A41C-07,LIHC,dev,11684,"(b) development only, pooled",newly excluded,83.12464428002276
+TCGA-DD-AAEI-01A-11R-A41C-07,LIHC,test,11990,"(b) development only, pooled",newly excluded,85.30165054069437
+TCGA-EB-A5SF-01A-11R-A311-07,SKCM,dev,11449,"(b) development only, pooled",newly excluded,71.21353486346955
+TCGA-ER-A194-01A-11R-A18U-07,SKCM,dev,11832,"(b) development only, pooled",newly excluded,73.59582011569323
+TCGA-ES-A2HS-01A-11R-A180-07,LIHC,dev,11911,"(b) development only, pooled",newly excluded,84.73961297666477
+TCGA-ES-A2HT-01A-12R-A180-07,LIHC,dev,11159,"(b) development only, pooled",newly excluded,79.38958451906659
+TCGA-F2-6880-01A-11R-2156-07,PAAD,dev,12300,"(b) development only, pooled",no longer excluded,69.52294822518652
+TCGA-G3-A3CJ-01A-11R-A213-07,LIHC,dev,11679,"(b) development only, pooled",newly excluded,83.08907228229937
+TCGA-KL-8326-01A-11R-2315-07,KICH,dev,11921,"(b) development only, pooled",newly excluded,82.97487297278485
+TCGA-KL-8327-01A-11R-2315-07,KICH,dev,11220,"(b) development only, pooled",newly excluded,78.09563583211526
+TCGA-KO-8409-01A-11R-2315-07,KICH,test,11822,"(b) development only, pooled",newly excluded,82.28579383308971
+TCGA-OR-A5JI-01A-11R-A29S-07,ACC,dev,11919,"(b) development only, pooled",newly excluded,78.53330697766357
+TCGA-OR-A5K3-01A-11R-A29S-07,ACC,dev,11602,"(b) development only, pooled",newly excluded,76.44462014890954
+TCGA-OR-A5K8-01A-11R-A29S-07,ACC,dev,11991,"(b) development only, pooled",newly excluded,79.00770903340582
+TCGA-OR-A5LA-01A-11R-A29S-07,ACC,dev,11321,"(b) development only, pooled",newly excluded,74.59313434802662
+TCGA-OR-A5LD-01A-11R-A29S-07,ACC,dev,11718,"(b) development only, pooled",newly excluded,77.20893457204981
+TCGA-OR-A5LN-01A-11R-A29S-07,ACC,dev,11306,"(b) development only, pooled",newly excluded,74.49430058641366
+TCGA-V4-A9E5-01A-11R-A405-07,UVM,dev,11418,"(b) development only, pooled",newly excluded,81.36825227151256
+TCGA-V4-A9E9-01A-11R-A405-07,UVM,test,11062,"(b) development only, pooled",newly excluded,78.83128451808302
+TCGA-V4-A9EA-01A-11R-A405-07,UVM,dev,10567,"(b) development only, pooled",newly excluded,75.3037591305897
+TCGA-V4-A9EC-01A-11R-A405-07,UVM,dev,11811,"(b) development only, pooled",newly excluded,84.16889363976483
+TCGA-V4-A9ET-01A-11R-A405-07,UVM,dev,11880,"(b) development only, pooled",newly excluded,84.66060929983966
+TCGA-V4-A9EY-01A-11R-A405-07,UVM,dev,10245,"(b) development only, pooled",newly excluded,73.00908605024051
+TCGA-VD-AA8N-01A-11R-A405-07,UVM,dev,11929,"(b) development only, pooled",newly excluded,85.00979868163192
+TCGA-VD-AA8Q-01A-11R-A405-07,UVM,dev,10878,"(b) development only, pooled",newly excluded,77.52004275788349
+TCGA-WC-A885-01A-11R-A405-07,UVM,dev,11743,"(b) development only, pooled",newly excluded,83.68430429360413
+TCGA-WX-AA47-01A-11R-A39D-07,LIHC,dev,10829,"(b) development only, pooled",newly excluded,77.04183266932272
