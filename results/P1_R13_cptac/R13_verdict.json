@@ -1,0 +1,125 @@
+{
+  "cohort": {
+    "tumours_scored": 1827,
+    "classes_scored": [
+      "BRCA",
+      "COAD",
+      "GBM",
+      "HNSC",
+      "LAML",
+      "LUAD",
+      "LUSC",
+      "OV",
+      "PAAD",
+      "SKCM",
+      "STAD",
+      "UCEC"
+    ],
+    "tumours_by_class": {
+      "BRCA": 117,
+      "COAD": 105,
+      "GBM": 193,
+      "HNSC": 108,
+      "LAML": 152,
+      "LUAD": 228,
+      "LUSC": 109,
+      "OV": 101,
+      "PAAD": 161,
+      "SKCM": 162,
+      "STAD": 151,
+      "UCEC": 240
+    }
+  },
+  "rule1_depth5_minus_unlimited_K50": [
+    {
+      "a": "depth5_k50_LR",
+      "diff": -0.220679,
+      "ci_low": -0.244319,
+      "ci_high": -0.197242,
+      "claimed": true,
+      "mcnemar_p": 0.0
+    },
+    {
+      "a": "depth5_k50_GBM",
+      "diff": -0.087494,
+      "ci_low": -0.109773,
+      "ci_high": -0.065905,
+      "claimed": true,
+      "mcnemar_p": 3e-06
+    }
+  ],
+  "rule1_replicates": true,
+  "secondary_depth_claimed": 22,
+  "secondary_depth_total": 22,
+  "rule2_quality_filter": [
+    {
+      "a": "final_k100_LR",
+      "diff": 0.1712,
+      "ci_low": 0.1556,
+      "ci_high": 0.1872,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k1000_LR",
+      "diff": 0.082,
+      "ci_low": 0.0692,
+      "ci_high": 0.0952,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k100_GBM",
+      "diff": 0.0744,
+      "ci_low": 0.0595,
+      "ci_high": 0.0886,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k1000_GBM",
+      "diff": 0.0617,
+      "ci_low": 0.0462,
+      "ci_high": 0.0765,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k100_LR_restricted",
+      "diff": 0.1052,
+      "ci_low": 0.0924,
+      "ci_high": 0.1179,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k1000_LR_restricted",
+      "diff": 0.0925,
+      "ci_low": 0.0792,
+      "ci_high": 0.1067,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k100_GBM_restricted",
+      "diff": 0.0314,
+      "ci_low": 0.0187,
+      "ci_high": 0.0439,
+      "claimed": true,
+      "non_inferior_0.01": true
+    },
+    {
+      "a": "final_k1000_GBM_restricted",
+      "diff": 0.04,
+      "ci_low": 0.025,
+      "ci_high": 0.054,
+      "claimed": true,
+      "non_inferior_0.01": true
+    }
+  ],
+  "predicted": {
+    "predicted": "2026-12-07T19:00:08",
+    "configs": 22
+  },
+  "date": "2026-12-07"
+}
