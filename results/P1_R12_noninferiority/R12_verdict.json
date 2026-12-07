@@ -1,0 +1,60 @@
+{
+  "primary_no_evidence_of_difference": {
+    "pan-cancer LR K=100 final minus baseline": true,
+    "pan-cancer LR K=1000 final minus baseline": true,
+    "pan-cancer GBM K=100 final minus baseline": true,
+    "pan-cancer GBM K=1000 final minus baseline": true,
+    "BRCA PAM50 LR K=50 final minus baseline": true,
+    "BRCA PAM50 LR K=50 final minus depth5": true,
+    "BRCA PAM50 GBM K=20 final minus baseline": true,
+    "BRCA PAM50 GBM K=20 final minus depth5": false,
+    "BRCA PAM50 GBM K=50 final minus baseline": true,
+    "BRCA PAM50 GBM K=50 final minus depth5": true
+  },
+  "secondary_post_hoc_margin": 0.01,
+  "non_inferior": {
+    "pan-cancer LR K=100 final minus baseline": false,
+    "pan-cancer LR K=1000 final minus baseline": true,
+    "pan-cancer GBM K=100 final minus baseline": false,
+    "pan-cancer GBM K=1000 final minus baseline": true,
+    "BRCA PAM50 LR K=50 final minus baseline": false,
+    "BRCA PAM50 LR K=50 final minus depth5": false,
+    "BRCA PAM50 GBM K=20 final minus baseline": false,
+    "BRCA PAM50 GBM K=20 final minus depth5": true,
+    "BRCA PAM50 GBM K=50 final minus baseline": false,
+    "BRCA PAM50 GBM K=50 final minus depth5": false
+  },
+  "smallest_margin_met": {
+    "pan-cancer LR K=100 final minus baseline": 0.0128,
+    "pan-cancer LR K=1000 final minus baseline": 0.0056,
+    "pan-cancer GBM K=100 final minus baseline": 0.0123,
+    "pan-cancer GBM K=1000 final minus baseline": 0.0014,
+    "BRCA PAM50 LR K=50 final minus baseline": 0.0439,
+    "BRCA PAM50 LR K=50 final minus depth5": 0.0487,
+    "BRCA PAM50 GBM K=20 final minus baseline": 0.0387,
+    "BRCA PAM50 GBM K=20 final minus depth5": 0.0,
+    "BRCA PAM50 GBM K=50 final minus baseline": 0.0529,
+    "BRCA PAM50 GBM K=50 final minus depth5": 0.0588
+  },
+  "equivalent_TOST": {
+    "pan-cancer LR K=100 final minus baseline": false,
+    "pan-cancer LR K=1000 final minus baseline": true,
+    "pan-cancer GBM K=100 final minus baseline": false,
+    "pan-cancer GBM K=1000 final minus baseline": false,
+    "BRCA PAM50 LR K=50 final minus baseline": false,
+    "BRCA PAM50 LR K=50 final minus depth5": false,
+    "BRCA PAM50 GBM K=20 final minus baseline": false,
+    "BRCA PAM50 GBM K=20 final minus depth5": false,
+    "BRCA PAM50 GBM K=50 final minus baseline": false,
+    "BRCA PAM50 GBM K=50 final minus depth5": false
+  },
+  "per_class_recall_ci_excludes_0": [
+    {
+      "clf": "GBM",
+      "K": 1000,
+      "class": "COAD",
+      "diff": 0.043
+    }
+  ],
+  "date": "2026-12-07"
+}
