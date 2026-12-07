@@ -1,0 +1,187 @@
+{
+  "primary_depth5_minus_unlimited_K50": [
+    {
+      "clf": "LR",
+      "diff": -0.0979,
+      "ci_low": -0.1202,
+      "ci_high": -0.0763,
+      "claimed": true,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "diff": -0.0618,
+      "ci_low": -0.0841,
+      "ci_high": -0.0406,
+      "claimed": true,
+      "mcnemar_p": 0.0
+    }
+  ],
+  "secondary_claimed": 9,
+  "secondary_total": 10,
+  "comparisons": [
+    {
+      "clf": "LR",
+      "K": 50,
+      "comparison": "depth 5 minus unlimited",
+      "primary": true,
+      "diff": -0.0979,
+      "ci_low": -0.1202,
+      "ci_high": -0.0763,
+      "claimed": true,
+      "only_depth_right": 74,
+      "only_unlimited_right": 289,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "LR",
+      "K": 50,
+      "comparison": "depth 8 minus unlimited",
+      "primary": false,
+      "diff": -0.0591,
+      "ci_low": -0.078,
+      "ci_high": -0.041,
+      "claimed": true,
+      "only_depth_right": 67,
+      "only_unlimited_right": 235,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "LR",
+      "K": 50,
+      "comparison": "depth 10 minus unlimited",
+      "primary": false,
+      "diff": -0.0309,
+      "ci_low": -0.0465,
+      "ci_high": -0.0156,
+      "claimed": true,
+      "only_depth_right": 72,
+      "only_unlimited_right": 182,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "LR",
+      "K": 100,
+      "comparison": "depth 5 minus unlimited",
+      "primary": false,
+      "diff": -0.0409,
+      "ci_low": -0.0538,
+      "ci_high": -0.0286,
+      "claimed": true,
+      "only_depth_right": 30,
+      "only_unlimited_right": 126,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "LR",
+      "K": 100,
+      "comparison": "depth 8 minus unlimited",
+      "primary": false,
+      "diff": -0.0293,
+      "ci_low": -0.0401,
+      "ci_high": -0.0186,
+      "claimed": true,
+      "only_depth_right": 27,
+      "only_unlimited_right": 108,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "LR",
+      "K": 100,
+      "comparison": "depth 10 minus unlimited",
+      "primary": false,
+      "diff": -0.0269,
+      "ci_low": -0.0376,
+      "ci_high": -0.0165,
+      "claimed": true,
+      "only_depth_right": 30,
+      "only_unlimited_right": 97,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 50,
+      "comparison": "depth 5 minus unlimited",
+      "primary": true,
+      "diff": -0.0618,
+      "ci_low": -0.0841,
+      "ci_high": -0.0406,
+      "claimed": true,
+      "only_depth_right": 48,
+      "only_unlimited_right": 175,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 50,
+      "comparison": "depth 8 minus unlimited",
+      "primary": false,
+      "diff": -0.0588,
+      "ci_low": -0.0828,
+      "ci_high": -0.0347,
+      "claimed": true,
+      "only_depth_right": 49,
+      "only_unlimited_right": 162,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 50,
+      "comparison": "depth 10 minus unlimited",
+      "primary": false,
+      "diff": -0.0322,
+      "ci_low": -0.0487,
+      "ci_high": -0.0171,
+      "claimed": true,
+      "only_depth_right": 47,
+      "only_unlimited_right": 128,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 100,
+      "comparison": "depth 5 minus unlimited",
+      "primary": false,
+      "diff": -0.0362,
+      "ci_low": -0.0534,
+      "ci_high": -0.0189,
+      "claimed": true,
+      "only_depth_right": 28,
+      "only_unlimited_right": 106,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 100,
+      "comparison": "depth 8 minus unlimited",
+      "primary": false,
+      "diff": -0.0223,
+      "ci_low": -0.0399,
+      "ci_high": -0.0036,
+      "claimed": true,
+      "only_depth_right": 31,
+      "only_unlimited_right": 73,
+      "mcnemar_p": 0.0
+    },
+    {
+      "clf": "GBM",
+      "K": 100,
+      "comparison": "depth 10 minus unlimited",
+      "primary": false,
+      "diff": -0.0177,
+      "ci_low": -0.0353,
+      "ci_high": 0.0004,
+      "claimed": false,
+      "only_depth_right": 30,
+      "only_unlimited_right": 72,
+      "mcnemar_p": 0.0
+    }
+  ],
+  "opened": {
+    "opened": "2026-12-07T12:08:24",
+    "openings_before": [
+      "2026-10-17T21:30:22"
+    ]
+  },
+  "date": "2026-12-07"
+}
