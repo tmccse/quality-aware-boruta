@@ -1,0 +1,11 @@
+cs,fold,C,nonzero_genes,converged,n_iter
+A,0,1.0,3000,True,222
+A,1,1.0,3001,True,255
+A,2,0.1,2611,True,408
+A,3,1.0,3000,True,224
+A,4,1.0,2999,True,288
+B,0,0.1,2620,True,436
+B,1,0.1,2658,True,369
+B,2,0.1,2586,True,385
+B,3,1.0,3000,True,321
+B,4,0.1,2565,True,428
