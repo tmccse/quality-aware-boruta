@@ -1,0 +1,31 @@
+{
+  "development_tumours": 8390,
+  "test_tumours": 2098,
+  "rule1_selection_unchanged": true,
+  "rule1_effect_claimed": false,
+  "top500_retention_gap": {
+    "final": 0.0092,
+    "baseline": 0.0043
+  },
+  "top500_seed_to_seed_published": {
+    "final": 0.9244,
+    "baseline": 0.933
+  },
+  "top500_seed_averaged_jaccard": {
+    "final": 0.9305,
+    "baseline": 0.9531
+  },
+  "rule2_accuracy_difference_claimed": true,
+  "retained_minus_published_range": [
+    -0.0041,
+    0.0145
+  ],
+  "retained_minus_published_CI_low_min": -0.0173,
+  "within_margin_0.01": false,
+  "rule3_filter_conclusion_holds": false,
+  "final_minus_baseline_range": [
+    -0.0026,
+    0.0095
+  ],
+  "date": "2026-12-14"
+}

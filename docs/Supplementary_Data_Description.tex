@@ -1,0 +1,175 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs,longtable,array,enumitem,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\tn}[1]{\texttt{#1}}
+\begin{document}
+
+{\Large\bfseries Supplementary Data: Description of Files\\[2pt] and Supplementary Methods}\par
+\vspace{4pt}
+{\raggedright Supplement to: \emph{Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification}\par
+Tareque Mohmud Chowdhury and Abu Raihan Mostofa Kamal\par
+Department of Computer Science and Engineering, Islamic University of Technology, Gazipur 1704, Bangladesh\par}
+\vspace{6pt}
+Section, table and equation numbers refer to the main text.
+
+\section{Overview}
+The file \tn{Supplementary\_Data.zip} contains the sample lists, cross-validation folds, gene categories, final gene rankings and test-set predictions behind the main text (Tables S1--S5), and the result tables of every analysis added in the revision (Tables S6--S17). They allow readers to check the splits, rebuild every gene panel, recompute the test-set and CPTAC results, and check every interval and count reported in the main text without rerunning the analysis.
+
+The zip holds this description and the same 66 tables in two forms:
+\begin{itemize}[leftmargin=14pt,itemsep=1pt]
+\item \tn{Supplementary\_Data.xlsx}: one workbook with a README sheet followed by one sheet per table;
+\item the same tables as CSV files, named as the sheets, plus \tn{README.csv}, for loading into analysis software.
+\end{itemize}
+The tables were assembled from the files saved by the analysis notebooks; nothing was refitted. The README sheet lists the number of rows and columns of every table. The code that produced every table, and the dated record of the analysis rules declared before each revision analysis, are in the public code repository given in the Data and Code Availability statement.
+
+\section{Naming conventions}
+\begin{longtable}{>{\raggedright}p{4.0cm}p{11.0cm}}
+\toprule
+Term in the files & Meaning in the main text\\
+\midrule
+\tn{final} & Quality-aware pipeline (expression filter, within-class quality filter with $|r_q| > 0.3$, category-aware ANOVA F pre-filter, Boruta with unlimited depth)\\
+\tn{baseline} & The same pipeline without the quality filter\\
+\tn{depth5}, \tn{depth8}, \tn{depth10} & Pipeline with Random Forest maximum depth 5, 8 or 10. PAM50: baseline pipeline at depth 5 (original analysis). Pan-cancer and CPTAC: quality-aware pipeline at depths 5, 8 and 10 (Section IV-N)\\
+\tn{None}, \tn{unlimited} & Unlimited depth\\
+\tn{PAM50} & The 50 PAM50 genes, an upper reference (PAM50 task only)\\
+\tn{LR}, \tn{GBM} & Logistic regression and LightGBM\\
+\tn{K}, \tn{k} & Panel size: the top $K$ genes of a ranking\\
+\tn{1-SE}, \tn{compact} & Panel chosen by the one-standard-error rule; compact panel ($K = 100$ pan-cancer, $K = 50$ PAM50)\\
+\tn{dev}, \tn{test} & Development set; locked test set\\
+\tn{<pipeline>\_k<K>\_<clf>} & Column or configuration name for one evaluated panel, e.g.\ \tn{final\_k1000\_LR}\\
+\tn{pancancer}, \tn{pan-cancer}, \tn{pam50} & The 33-class pan-cancer task; the 5-class breast cancer PAM50 task\\
+\tn{SCAN-B}, \tn{CPTAC} & The independent cohorts (Section III-D)\\
+\bottomrule
+\end{longtable}
+
+\section{Tables}
+\begin{longtable}{>{\raggedright}p{4.8cm}>{\raggedright}p{7.6cm}>{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+Sheet / file & Contents & Main text\\
+\midrule
+\endhead
+\multicolumn{3}{l}{\emph{Data, rankings and locked test sets (original submission)}}\\
+\tn{S1\_samples} & One row per tumour sample considered (one per patient, before quality control) & Sec.\ III-B, Table 1\\
+\tn{S2\_cv\_folds} & Assignment of every sample to the locked test set or to a fold of the $3\times5$-fold CV & Sec.\ III-B\\
+\tn{S3\_genes} & All 60,660 genes with GENCODE v36 gene type and RNA category & Sec.\ III-A\\
+\tn{S4\_rank\_pancancer\_final}, \tn{\_baseline}, \tn{\_depth5}, \tn{\_depth8}, \tn{\_depth10} & Final pan-cancer rankings, fitted on all development samples & Sec.\ III-L, Tables 5, 6\\
+\tn{S4\_rank\_pam50\_final}, \tn{\_baseline}, \tn{\_depth5} & Final PAM50 rankings, fitted on all development samples & Sec.\ III-L, Table 5\\
+\tn{S5\_test\_<task>\_pred} & Predicted class of every test sample for every evaluated panel & Sec.\ IV-M\\
+\tn{S5\_test\_<task>\_metrics} & Balanced accuracy with 95\% CI, macro-F1, accuracy and paired comparisons & Table 5, Fig.\ 6\\
+\tn{S5\_test\_<task>\_recall} & Per-class recall of every evaluated panel & Sec.\ IV-M\\
+\midrule
+\multicolumn{3}{l}{\emph{Statistical intervals and robustness (revision)}}\\
+\tn{S6a\_depth\_gap\_ci} & Depth gap with cluster-bootstrap and $t$ intervals, by cohort, panel size and depth & Sec.\ III-O, IV-A, IV-D\\
+\tn{S6b\_nogueira\_phi}, \tn{S6c\_nogueira\_differences} & Nogueira stability and paired differences between depths, with jackknife-$t$ and asymptotic intervals & Sec.\ IV-A, IV-D\\
+\tn{S6d\_accuracy\_differences} & Fold-paired accuracy differences with bootstrap, $t$ and Nadeau--Bengio intervals & Sec.\ III-O, IV-B\\
+\tn{S6e\_seeds\_3\_vs\_5}, \tn{S6f\_seed\_subsets} & Three against five seeds; every three-seed subset of five seeds & Sec.\ IV-E\\
+\tn{S6g\_interval\_calibration} & Simulated coverage of nominal 95\% intervals with five folds & Sec.\ III-O; Suppl.\ Methods S1\\
+\tn{S7a\_iterations\_counts}, \tn{S7b\_iterations\_depth\_gap} & Confirmed, tentative and rejected genes, and the depth gap, after 50 to 200 iterations & Sec.\ III-M, IV-E\\
+\tn{S8a--S8c\_complexity\_*} & Leaf-count and leaf-size limits: gap, realized depth and accuracy & Sec.\ III-M, IV-E\\
+\tn{S9a--S9c\_borutapy\_*} & Our implementation against BorutaPy 0.4.3: agreement, depth effect and counts & Sec.\ III-M, IV-E\\
+\midrule
+\multicolumn{3}{l}{\emph{Quality association, comparisons and SCAN-B (revision)}}\\
+\tn{S10a--S10e\_quality\_*} & Validity of the quality measure: sample-level correlations, gene-level checks in TCGA and SCAN-B, plate and tissue source site & Sec.\ III-G, IV-G\\
+\tn{S11a\_quota\_top500}, \tn{S11b\_quota\_comparisons} & Category quotas crossed with the quality filter & Sec.\ III-N, IV-H\\
+\tn{S12a--S12c\_rankings\_*} & Boruta, ANOVA F and Elastic Net rankings at equal panel size & Sec.\ III-N, IV-I\\
+\tn{S13a--S13e\_scanb\_*} & SCAN-B: depth gap by cap, accuracy, quality-associated share, and the genes removed by the filter & Sec.\ III-D, IV-J, Table 4\\
+\midrule
+\multicolumn{3}{l}{\emph{Quality control, test sets and CPTAC (revision)}}\\
+\tn{S14a--S14g\_qc\_*} & Quality-control rules, cut-offs, the 19 excluded tumours, test sensitivity, and the final pipelines rerun with them retained & Sec.\ III-B, IV-L\\
+\tn{S15a--S15d\_testdepth\_*} & Depth on the pan-cancer locked test set: accuracy, comparisons, ranking overlap and predictions & Sec.\ III-L, IV-N, Table 6\\
+\tn{S16a\_noninferiority}, \tn{S16b\_filter\_class\_recall} & Post hoc non-inferiority of the quality filter; per-class recall differences & Sec.\ III-L, IV-M\\
+\tn{S17a--S17f\_cptac\_*} & CPTAC: classes, cohort, accuracy, comparisons, per-class recall and predictions & Sec.\ III-D, IV-O, Table 6\\
+\bottomrule
+\end{longtable}
+
+\section{Columns}
+\subsection*{S1\_samples}
+\begin{longtable}{>{\raggedright}p{4.0cm}p{11.0cm}}
+\tn{aliquot}, \tn{patient} & TCGA aliquot and patient barcodes\\
+\tn{label} & Class: the TCGA project (cancer type)\\
+\tn{label\_fine} & Stratum used to balance the splits (esophageal carcinoma split by recorded histology); not used as a class\\
+\tn{sample\_type\_code}, \tn{tss}, \tn{plate} & Sample type (01 primary, 03 blood-derived for LAML, 06 metastatic), tissue source site and plate, parsed from the barcode\\
+\tn{lib\_size}, \tn{n\_detected} & Library size and number of genes with TPM $>$ 1\\
+\tn{qc\_flag} & Loose quality flags (library size or detected genes more than three median absolute deviations below the cancer-type median); flagged samples were kept unless excluded\\
+\tn{exclude} & True for the 19 samples removed by the strict rule (Section III-B; see S14)\\
+\tn{set} & \tn{dev} or \tn{test}\\
+\end{longtable}
+Excluding the 19 samples gives the 10,469 tumours of Table 1 (8,374 development, 2,095 test).
+
+\subsection*{S2\_cv\_folds and S3\_genes}
+S2: \tn{aliquot}, \tn{set}, and the CV \tn{repeat} (0--2) and validation \tn{fold} (0--4) in which the sample is held out; $-1$ for test samples. Repeat 0 was used for all development experiments and repeat 1 for the replication check. S3: GENCODE v36 gene identifier, gene name, gene type and RNA category (mRNA, lncRNA, miRNA, other).
+
+\subsection*{S4\_rank\_*}
+\tn{rank} (1 = first selected), \tn{gene\_id}, \tn{gene\_name}, \tn{gene\_type}, \tn{category}, and \tn{mean\_hit\_rate}, the Boruta hit rate averaged over three seeds (Equation (2)); ties were broken by mean importance. The PAM50 rankings have one more column, \tn{is\_pam50}. The pan-cancer depth rankings (\tn{depth5}, \tn{depth8}, \tn{depth10}, Section IV-N) have the same columns except \tn{mean\_hit\_rate}, which was not saved for them. Each ranking lists every candidate gene that entered Boruta, so it has 3,000 rows; the baseline pan-cancer ranking has 3,001, because each RNA category's quota is rounded separately, and the extra gene ranks last with a hit rate of 0 and is in no reported panel. The panel of size $K$ is the first $K$ rows; for example, the 1,000-gene pan-cancer panel of Table 5 is the first 1,000 rows of \tn{S4\_rank\_pancancer\_final}.
+
+\subsection*{S5\_test\_*}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt]
+\item \tn{\_pred}: one row per test sample, one column per evaluated panel (\tn{<pipeline>\_k<K>\_<clf>}) with the predicted class, and \tn{true\_label}.
+\item \tn{\_metrics}: \tn{clf}, \tn{K}, \tn{panel} (pan-cancer only), \tn{pipeline}, \tn{balanced\_accuracy}, \tn{CI\_low} and \tn{CI\_high} (95\% interval from 2,000 bootstrap resamples drawn within class), \tn{macro\_F1} and \tn{accuracy}. Rows whose pipeline reads \emph{A minus B} give the paired difference; \tn{only\_a\_right} and \tn{only\_b\_right} count the test samples classified correctly by only one of the two panels, and \tn{mcnemar\_p} is the exact McNemar $p$-value.
+\item \tn{\_recall}: one row per class, the number of test samples (\tn{n\_test}) and one column per panel.
+\end{itemize}
+The PAM50 test set was scored once. The pan-cancer test set was scored a second time, only for the depth comparison declared in advance (Section III-L; results in S15), and a third time, only for the quality-control sensitivity check with the excluded tumours retained (Section IV-L; results in S14f--S14g).
+
+\subsection*{Columns shared by the revision tables (S6--S17)}
+\begin{longtable}{>{\raggedright}p{4.0cm}p{11.0cm}}
+\tn{diff}, \tn{mean\_diff}, \tn{gap} & Difference, or depth gap (Equation (3)), in the direction named in the row (\emph{A minus B}, or the setting minus its reference)\\
+\tn{ci\_low}, \tn{ci\_high}; \tn{boot\_lo}, \tn{boot\_hi} & 95\% bootstrap interval: over folds and seed pairs for gaps, over folds for validation accuracy, and over tumours drawn within class for test-set and CPTAC accuracy\\
+\tn{t\_lo}, \tn{t\_hi} & 95\% $t$ interval over the five fold values (4 degrees of freedom)\\
+\tn{nb\_lo}, \tn{nb\_hi} & Corrected resampled $t$ interval of Nadeau and Bengio (Section III-O)\\
+\tn{jack\_lo}, \tn{jack\_hi}; \tn{nog\_lo}, \tn{nog\_hi} & Leave-one-fold-out jackknife-$t$ interval; asymptotic interval of Nogueira \emph{et al.} (shown for comparison only)\\
+\tn{folds\_positive}, \tn{folds\_higher} & Number of the five folds in which the difference is positive or the first setting is higher\\
+\tn{claimed} & True when the decision rule declared before the analysis was met (for gaps: gap $\geq 0.05$ and interval excluding 0; for differences: interval excluding 0)\\
+\tn{robust} & True when the Nadeau--Bengio interval also excludes 0; only such differences are called established in the main text\\
+\tn{primary} & True for the comparison declared primary before scoring\\
+\tn{only\_*\_right}, \tn{mcnemar\_p} & Tumours classified correctly by only one of two pipelines; exact McNemar $p$-value\\
+\tn{seed\_J}, \tn{cross\_J} & Mean Jaccard of top-500 sets between seeds at one setting; between that setting and its reference\\
+\tn{val\_share\_|r\_q|>0.3} & Share of the top 500 whose $|r_q|$, recomputed on validation samples, exceeds 0.3\\
+\tn{config} & Pipeline, panel size and classifier, as \tn{<pipeline>\_k<K>\_<clf>}\\
+\end{longtable}
+Tables S6d and S11b contain every comparison computed, including those that are not reported in the main text; the main text reports a difference as established only where \tn{robust} is true. In S17, configurations ending in \tn{\_restricted} score predictions restricted to the 12 CPTAC classes; all others score predictions over all 33 TCGA classes.
+
+\section{Supplementary Methods}
+\subsection*{S1. Calibration of confidence intervals with five folds (Table S6g)}
+With five cross-validation folds, interval methods that rely on large-sample approximations may not reach their nominal coverage. Before computing the intervals of the main text, we checked their coverage by simulation (600 replicates each, random seed 1).
+\begin{itemize}[leftmargin=14pt,itemsep=1pt]
+\item \emph{Nogueira stability.} Each replicate drew five selections of 500 of 3,000 features: a fixed signal (3,000 sorted standard normal values) plus independent normal noise (standard deviation 0.15) per selection, keeping the 500 highest scores. This gives a stability near 0.85, as in the pan-cancer data. The true value was taken as the mean stability over replicates. The asymptotic 95\% interval of Nogueira \emph{et al.} covered it in 73\% of replicates, and the leave-one-fold-out jackknife with the $t$ quantile (4 degrees of freedom) in 97\%.
+\item \emph{Mean of five fold values.} Each replicate drew five standard normal values (true mean 0). A percentile bootstrap over the five values (500 resamples) covered 0 in 83\% of replicates, and the $t$ interval (4 degrees of freedom) in 95\%.
+\end{itemize}
+We therefore used the jackknife-$t$ interval for stability, checked bootstrap intervals over folds with $t$ intervals, and, because training folds overlap, required the Nadeau--Bengio corrected interval to exclude 0 before calling an accuracy difference established (Section III-O).
+
+\subsection*{S2. Assignment of CPTAC tumours to TCGA classes (Table S17)}
+CPTAC-2 and CPTAC-3 cases were taken from the GDC open-access tier (STAR--Counts, GENCODE v36, as for TCGA). We kept one primary tumour per case, excluded any case with a TCGA identifier, and assigned classes from the recorded primary site and primary diagnosis with the rules below, fixed before any CPTAC expression was read; the first matching rule wins.
+\begin{longtable}{>{\raggedright}p{5.2cm}>{\raggedright}p{6.4cm}>{\raggedright\arraybackslash}p{3.0cm}}
+\toprule
+Primary site contains & Primary diagnosis contains & Class\\
+\midrule
+kidney & clear cell / papillary / chromophobe & KIRC / KIRP / KICH\\
+bronchus, lung & squamous / adenocarcinoma & LUSC / LUAD\\
+uterus, endometrium & carcinosarcoma / endometrioid, serous, adenocarcinoma & UCS / UCEC\\
+pancreas & duct, adenocarcinoma & PAAD\\
+brain & glioblastoma, gliosarcoma / astrocytoma, oligodendroglioma & GBM / LGG\\
+head and neck sites$^{a}$ & squamous & HNSC\\
+breast & duct, lobular, carcinoma & BRCA\\
+colon / rectum, rectosigmoid & adenocarcinoma & COAD / READ\\
+ovary, female genital, peritoneum & serous & OV\\
+stomach & adenocarcinoma & STAD\\
+skin & melanoma & SKCM\\
+haematopoietic, bone marrow, blood & myeloid leukemia & LAML\\
+\bottomrule
+\multicolumn{3}{p{15.0cm}}{\footnotesize $^{a}$Larynx, tongue, mouth, oral cavity, gum, lip, tonsil, oropharynx, hypopharynx, pharynx, palate, nasal cavity and sinuses.}\\
+\end{longtable}
+Kidney tumours recorded only as \emph{renal cell carcinoma, NOS} were assigned by ICD-O-3 morphology (8310/3 KIRC, 8260/3 KIRP, 8317/3 KICH); those coded 8312/3 (renal cell carcinoma, not otherwise specified) were excluded. Of 1,843 mapped tumours, the 1,827 in the 12 classes with at least 10 tumours were scored (S17a). The rules were completed after the first listing of cases and before prediction, to cover sites and diagnoses missing from the first version; this change is recorded with its date in the record of analysis rules.
+
+\subsection*{S3. Record of analysis rules and test-set scoring}
+For every analysis added in the revision, the comparisons, primary outcomes and decision rules were written to a dated record before the analysis was run, and any later change was logged with its reason; the record is in the code repository. The pan-cancer locked test set was scored twice: once in the original analysis, and once for the depth comparison of Section IV-N, declared in advance. Both scorings are logged with their times, and the second added only the depth pipelines without changing any earlier choice. CPTAC was predicted once.
+
+\section{Data sources and use}
+TCGA and CPTAC expression data are from the NCI Genomic Data Commons, open-access tier (STAR--Counts workflow, GENCODE v36; Data Release 46.0). PAM50 labels and ABSOLUTE purity estimates are from the TCGA PanCanAtlas (PAM50 via cBioPortal, study \tn{brca\_tcga\_pan\_can\_atlas\_2018}). SCAN-B data are from GEO (GSE96058). The files contain identifiers and derived results only, no expression values; the expression data can be downloaded from their sources with the identifiers in S1\_samples and S17b\_cptac\_cohort. Use of the underlying data remains subject to the terms of their providers.
+
+\end{document}
