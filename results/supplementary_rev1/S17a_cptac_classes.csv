@@ -1,0 +1,17 @@
+class,cptac_tumours,scored
+UCEC,240,True
+LUAD,228,True
+GBM,193,True
+SKCM,162,True
+PAAD,161,True
+LAML,152,True
+STAD,151,True
+BRCA,117,True
+LUSC,109,True
+HNSC,108,True
+COAD,105,True
+OV,101,True
+KIRP,9,False
+LGG,4,False
+KICH,2,False
+READ,1,False

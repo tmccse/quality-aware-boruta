@@ -1,0 +1,4 @@
+rule,excluded,dev,test,same_as_published,newly_excluded,no_longer_excluded
+"published (all tumours, by type)",19,16,3,19,0,0
+"(a) development only, by type",18,15,3,18,0,1
+"(b) development only, pooled",53,45,8,15,38,4

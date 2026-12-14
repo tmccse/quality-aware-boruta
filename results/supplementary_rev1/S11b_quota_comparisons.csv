@@ -1,0 +1,101 @@
+comparison,measure,clf,k,diff,ci_low,ci_high,claimed
+"Q1 quotas, no filter (C - A)",val_share_|r_q|>0.3,,,0.0008,-0.0027999999999999,0.0044099999999999,False
+"Q1 quotas, no filter (C - A)",share_mRNA,,,0.0128,0.01,0.016,True
+"Q1 quotas, no filter (C - A)",share_lncRNA,,,-0.0152,-0.0192,-0.0112,True
+"Q1 quotas, no filter (C - A)",share_miRNA,,,-0.0012,-0.002,-0.0004,True
+"Q1 quotas, no filter (C - A)",share_other,,,0.0036,-0.0004,0.0076099999999999,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,LR,50.0,0.0027458631925416,-0.0040565765452005,0.0092785038616175,False
+"Q1 quotas, no filter (C - A)",quality_gap,LR,50.0,0.0066513880337182,-0.0036443688850468,0.0145838829906622,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,LR,100.0,0.0035844683415235,-7.707284134610545e-05,0.0079271298905221,False
+"Q1 quotas, no filter (C - A)",quality_gap,LR,100.0,0.0002212459982031,-0.0056128655079295,0.0074438788337205,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,LR,200.0,0.0031877480656928,-0.0007146814641237,0.0071303740942506,False
+"Q1 quotas, no filter (C - A)",quality_gap,LR,200.0,0.0111076184109541,-0.0022712165851631,0.0324064052519117,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,LR,500.0,0.0011392841374941,-0.0018319177686607,0.0040336683572598,False
+"Q1 quotas, no filter (C - A)",quality_gap,LR,500.0,-0.0047710854038095,-0.0141665940654383,0.0032077840676604,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,LR,1000.0,0.0012517602866292,-0.00302396418315,0.0055274847564085,False
+"Q1 quotas, no filter (C - A)",quality_gap,LR,1000.0,-0.0066809358215325,-0.0240942248807534,0.0049499256098314,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,GBM,50.0,0.0106480559009377,0.0059948608864492,0.0153012509154262,True
+"Q1 quotas, no filter (C - A)",quality_gap,GBM,50.0,-0.0047411793123377,-0.0130716460380167,0.0030686616552879,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,GBM,100.0,0.0032708724738717,-0.0006579629717782,0.0071997079195216,False
+"Q1 quotas, no filter (C - A)",quality_gap,GBM,100.0,-0.0034536177928261,-0.0189869570503918,0.0125184272368108,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,GBM,200.0,-0.0025965816259605,-0.0081668263207844,0.0043324708629057,False
+"Q1 quotas, no filter (C - A)",quality_gap,GBM,200.0,-0.007753875817581,-0.0178886698768873,0.0023809182417252,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,GBM,500.0,0.0004065847869672,-0.0035953525876534,0.0044085221615878,False
+"Q1 quotas, no filter (C - A)",quality_gap,GBM,500.0,-0.0088525008152511,-0.0299553997672055,0.0066016540209343,False
+"Q1 quotas, no filter (C - A)",balanced_accuracy,GBM,1000.0,0.003562874744098,-0.0008948596418536,0.0068649729515641,False
+"Q1 quotas, no filter (C - A)",quality_gap,GBM,1000.0,-0.0127075881738084,-0.0356862766304818,0.0049978839704787,False
+"Q1 quotas, with filter (D - B)",val_share_|r_q|>0.3,,,0.0016,-0.0012,0.0044,False
+"Q1 quotas, with filter (D - B)",share_mRNA,,,0.0263999999999999,0.0195999999999999,0.0319999999999999,True
+"Q1 quotas, with filter (D - B)",share_lncRNA,,,-0.0528,-0.0567999999999999,-0.04879,True
+"Q1 quotas, with filter (D - B)",share_miRNA,,,0.0008,0.0,0.0016,False
+"Q1 quotas, with filter (D - B)",share_other,,,0.0255999999999999,0.0203999999999999,0.0303999999999999,True
+"Q1 quotas, with filter (D - B)",balanced_accuracy,LR,50.0,0.0057607237072758,0.001621778691295,0.0098842729239357,True
+"Q1 quotas, with filter (D - B)",quality_gap,LR,50.0,-0.0105404464968557,-0.0263271909234089,0.0021157210746753,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,LR,100.0,-0.0055996130556328,-0.0117865126286607,-0.0001441173912679,True
+"Q1 quotas, with filter (D - B)",quality_gap,LR,100.0,-0.0010557022454506,-0.007650408474053,0.0069259743397791,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,LR,200.0,-0.0023338201145704,-0.0084943623328321,0.0028529649000605,False
+"Q1 quotas, with filter (D - B)",quality_gap,LR,200.0,0.0081726502343786,-0.0069859144062533,0.0229725418469358,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,LR,500.0,0.0018066377684706,-0.0032182957405421,0.0061953064309182,False
+"Q1 quotas, with filter (D - B)",quality_gap,LR,500.0,-0.0077334424683086,-0.0103195584052235,-0.0051473265313938,True
+"Q1 quotas, with filter (D - B)",balanced_accuracy,LR,1000.0,-0.001843801385746,-0.0039704729688429,0.0011381168820389,False
+"Q1 quotas, with filter (D - B)",quality_gap,LR,1000.0,0.0030544103245159,-0.0051560896008516,0.0112649102498834,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,GBM,50.0,-0.0121190398767133,-0.0221638684053614,-0.0024319272742861,True
+"Q1 quotas, with filter (D - B)",quality_gap,GBM,50.0,0.000818808801174,-0.0172144796368581,0.0188137980253952,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,GBM,100.0,-0.0149806664818624,-0.0182177051284336,-0.0117436278352913,True
+"Q1 quotas, with filter (D - B)",quality_gap,GBM,100.0,0.0127544091209425,-0.005060511181667,0.0296685184079666,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,GBM,200.0,-0.0079363841798089,-0.0167450316089158,-0.0020891912514114,True
+"Q1 quotas, with filter (D - B)",quality_gap,GBM,200.0,-0.003786204060032,-0.0156045504966348,0.0080321423765708,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,GBM,500.0,-0.0030812668299331,-0.0080317322564346,0.0013982692199697,False
+"Q1 quotas, with filter (D - B)",quality_gap,GBM,500.0,0.0010508151470036,-0.0081835464214255,0.0141191444159282,False
+"Q1 quotas, with filter (D - B)",balanced_accuracy,GBM,1000.0,-0.0079139445465302,-0.0118544573568405,-0.0042173756628699,True
+"Q1 quotas, with filter (D - B)",quality_gap,GBM,1000.0,0.0085490063466237,-0.002393175185955,0.0185703352396092,False
+"Q2 filter with quotas (B - A, published)",val_share_|r_q|>0.3,,,-0.0404,-0.0427999999999999,-0.038,True
+"Q2 filter with quotas (B - A, published)",share_mRNA,,,-0.0355999999999999,-0.0407999999999999,-0.0295999999999999,True
+"Q2 filter with quotas (B - A, published)",share_lncRNA,,,0.0259999999999999,0.0195999999999999,0.032,True
+"Q2 filter with quotas (B - A, published)",share_miRNA,,,0.0,0.0,0.0,False
+"Q2 filter with quotas (B - A, published)",share_other,,,0.0096,0.0052,0.0156,True
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,LR,50.0,0.0018432612576962,-0.0039928855810201,0.00772983380411,False
+"Q2 filter with quotas (B - A, published)",quality_gap,LR,50.0,0.0177986753083337,0.0076738000195783,0.0274476503585932,True
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,LR,100.0,0.0028134253747916,-0.0018453595054656,0.0074722102550489,False
+"Q2 filter with quotas (B - A, published)",quality_gap,LR,100.0,0.0003994018480812,-0.004296198796671,0.0064783861101924,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,LR,200.0,0.0037665308507524,-0.0012075932907588,0.0087406549922637,False
+"Q2 filter with quotas (B - A, published)",quality_gap,LR,200.0,0.0067364525498615,-0.0015520334941653,0.0150249385938884,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,LR,500.0,0.0036509261363816,0.000444375555503,0.0073178823065971,True
+"Q2 filter with quotas (B - A, published)",quality_gap,LR,500.0,0.0022026146917533,-0.0047607364951983,0.0084195123073029,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,LR,1000.0,0.004914138978191,0.0014745444992995,0.0086321245121079,True
+"Q2 filter with quotas (B - A, published)",quality_gap,LR,1000.0,-0.0044794004048824,-0.0102252547855503,0.0016488128785376,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,GBM,50.0,0.0197852909514924,0.0125637627551066,0.0273760453564618,True
+"Q2 filter with quotas (B - A, published)",quality_gap,GBM,50.0,0.0090874788182368,-0.008386897072596,0.0267537249440734,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,GBM,100.0,0.0060602942178391,0.0035579596254735,0.0088416258538295,True
+"Q2 filter with quotas (B - A, published)",quality_gap,GBM,100.0,0.0042135118656939,-0.0075937143571578,0.0184202861217069,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,GBM,200.0,0.0073174456563016,0.0033002588530538,0.0117968033982737,True
+"Q2 filter with quotas (B - A, published)",quality_gap,GBM,200.0,-0.0026576081633082,-0.0100416226507906,0.0042075315911545,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,GBM,500.0,0.0003813867760841,-0.0031283470971188,0.0035301643732815,False
+"Q2 filter with quotas (B - A, published)",quality_gap,GBM,500.0,0.0002721201293691,-0.011004171642716,0.0106873062846181,False
+"Q2 filter with quotas (B - A, published)",balanced_accuracy,GBM,1000.0,0.0079435164582962,0.0041637192811824,0.0113447378178753,True
+"Q2 filter with quotas (B - A, published)",quality_gap,GBM,1000.0,-0.0079455268604561,-0.0238635465645046,0.0048651557549202,False
+Q2 filter without quotas (D - C),val_share_|r_q|>0.3,,,-0.0396,-0.0427999999999999,-0.0364,True
+Q2 filter without quotas (D - C),share_mRNA,,,-0.022,-0.0244,-0.0196,True
+Q2 filter without quotas (D - C),share_lncRNA,,,-0.0115999999999999,-0.0147999999999999,-0.0071999999999999,True
+Q2 filter without quotas (D - C),share_miRNA,,,0.002,0.002,0.002,True
+Q2 filter without quotas (D - C),share_other,,,0.0315999999999999,0.0256,0.0356099999999999,True
+Q2 filter without quotas (D - C),balanced_accuracy,LR,50.0,0.0048581217724304,0.0009530965689136,0.0083353830042446,True
+Q2 filter without quotas (D - C),quality_gap,LR,50.0,0.0006068407777596,-0.0077144100090821,0.0083599992253797,False
+Q2 filter without quotas (D - C),balanced_accuracy,LR,100.0,-0.0063706560223647,-0.0107415226020549,-0.0019997894426745,True
+Q2 filter without quotas (D - C),quality_gap,LR,100.0,-0.0008775463955725,-0.0086697161760853,0.0103138817865757,False
+Q2 filter without quotas (D - C),balanced_accuracy,LR,200.0,-0.0017550373295108,-0.0048688335183742,0.0013587588593525,False
+Q2 filter without quotas (D - C),quality_gap,LR,200.0,0.003801484373286,-0.0012793926948381,0.0089069222115759,False
+Q2 filter without quotas (D - C),balanced_accuracy,LR,500.0,0.0043182797673581,0.0013032979204506,0.0078303133352318,True
+Q2 filter without quotas (D - C),quality_gap,LR,500.0,-0.0007597423727457,-0.0072049959631343,0.0086896190571226,False
+Q2 filter without quotas (D - C),balanced_accuracy,LR,1000.0,0.0018185773058157,-0.0004350580357111,0.0040722126473426,False
+Q2 filter without quotas (D - C),quality_gap,LR,1000.0,0.005255945741166,-0.0068510231313137,0.0173692901055147,False
+Q2 filter without quotas (D - C),balanced_accuracy,GBM,50.0,-0.0029818048261586,-0.0060798328419293,0.0006821167578483,False
+Q2 filter without quotas (D - C),quality_gap,GBM,50.0,0.0146474669317486,0.0007368395392037,0.0254177335211051,True
+Q2 filter without quotas (D - C),balanced_accuracy,GBM,100.0,-0.012191244737895,-0.0181987739826681,-0.0064162182443117,True
+Q2 filter without quotas (D - C),quality_gap,GBM,100.0,0.0204215387794626,0.0035540062702645,0.0386410573813067,True
+Q2 filter without quotas (D - C),balanced_accuracy,GBM,200.0,0.0019776431024531,-0.0027081179116205,0.0058074940070727,False
+Q2 filter without quotas (D - C),quality_gap,GBM,200.0,0.0013100635942407,-0.0108480915081697,0.0168710764365492,False
+Q2 filter without quotas (D - C),balanced_accuracy,GBM,500.0,-0.0031064648408161,-0.0108398760668252,0.00441892428482,False
+Q2 filter without quotas (D - C),quality_gap,GBM,500.0,0.0101754360916239,-0.0009821626958386,0.0213330348790866,False
+Q2 filter without quotas (D - C),balanced_accuracy,GBM,1000.0,-0.003533302832332,-0.0084538125610036,0.0014931494105218,False
+Q2 filter without quotas (D - C),quality_gap,GBM,1000.0,0.013311067659976,-0.0048906070270045,0.0304192499625403,False

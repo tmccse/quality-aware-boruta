@@ -1,0 +1,137 @@
+Supplementary Data
+Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification
+""
+S1_samples: every tumour sample considered (one per patient). label = cancer type (TCGA project);
+  label_fine = stratum used for splitting (ESCA split by histology); n_detected = genes with TPM > 1;
+  qc_flag = loose 3-MAD flags (kept); exclude = True for the 19 samples removed by the strict rule;
+  set = dev (development) or test (locked test set).
+"S2_cv_folds: aliquot, set, repeat (0-2) and fold (0-4) of the 3 x 5-fold CV; repeat 0 = main"
+"  experiments, repeat 1 = replication check; test samples have repeat = fold = -1."
+"S3_genes: GENCODE v36 gene identifiers, names, gene types and the four RNA categories used."
+S4_rank_<task>_<pipeline>: final rankings fitted on all development samples (unlimited depth unless
+  the name says otherwise; three seeds). Rows in rank order; the top K rows form each panel.
+"S5_test_<task>_pred: predicted class per test sample for every evaluated panel, with the true label."
+"S5_test_<task>_metrics: balanced accuracy with 95% CI (2,000 bootstrap resamples drawn within class),"
+"  macro-F1 and accuracy per panel; rows 'A minus B' give paired differences, only_a_right/only_b_right"
+  and the exact McNemar p.
+S5_test_<task>_recall: per-class recall per panel (column 'class'). The PAM50 test set was scored once; the
+"  pan-cancer test set was scored a second time, only for the depth comparison declared in advance (S15)."
+""
+Revision tables (S6-S17); each block lists the main-text section it supports.
+S6a_depth_gap_ci: depth gap with cluster-bootstrap and t intervals; claimed = gap >= 0.05 and interval excludes 0
+S6b_nogueira_phi: Nogueira stability with jackknife-t and asymptotic intervals
+S6c_nogueira_differences: paired differences in stability between depths
+"S6d_accuracy_differences: fold-paired accuracy differences: bootstrap, t and Nadeau-Bengio (nb_) intervals; robust = nb interval excludes 0"
+"S6e_seeds_3_vs_5: three against five seeds at depths 5, 15 and unlimited"
+S6f_seed_subsets: every three-seed subset of five seeds
+S6g_interval_calibration: simulated coverage of nominal 95% intervals with five folds (see Supplementary Methods)
+"S7a_iterations_counts: confirmed, tentative and rejected genes by depth and iteration budget"
+S7b_iterations_depth_gap: depth gap and seed agreement by depth after 50 to 200 iterations
+S8a_complexity_gaps: gap of leaf-count and leaf-size limits against the default forest
+S8b_complexity_realized: realized depth under each limit
+S8c_complexity_accuracy: validation accuracy under each limit
+S9a_borutapy_agreement: top-500 overlap of our implementation and BorutaPy 0.4.3
+S9b_borutapy_depth_effect: depth-5 against unlimited depth in each implementation
+S9c_borutapy_counts: confirmed and tentative counts by implementation
+"S10a_quality_sample_level: within-class correlation of log10 detected genes with library size, purity and proliferation"
+"S10b_quality_tcga_genes: per fold: flagged genes, coupling-free check, library size, purity and proliferation adjustment"
+"S10c_quality_scanb_genes: per fold, SCAN-B: proliferation adjustment"
+"S10d_quality_batch_samples: variance of log10 detected genes explained by plate and tissue source site, with permutation p"
+S10e_quality_batch_genes: flagged genes kept after centring within plate or site
+S11a_quota_top500: top-500 properties of the four pipelines (quotas x quality filter)
+S11b_quota_comparisons: paired comparisons between the four pipelines
+"S12a_rankings_accuracy: validation accuracy of Boruta, ANOVA F and Elastic Net rankings by fold"
+S12b_rankings_comparisons: paired comparisons at equal panel size
+"S12c_rankings_top500: stability, overlap with Boruta and quality-associated share of each top 500"
+S13a_scanb_depth_gap: SCAN-B depth gap by cap (cap_over_D = share of the median realized depth)
+S13b_scanb_accuracy: SCAN-B accuracy of each cap and of the quality filter
+S13c_scanb_quality_share: SCAN-B quality-associated share of the top 500 by fold
+"S13d_scanb_filter_accuracy: SCAN-B: baseline, filtered and baseline with removed genes skipped"
+S13e_scanb_removed_genes: SCAN-B: genes removed by the filter against their replacements
+"S14a_qc_rules: exclusions under the published, development-only and pooled references"
+S14b_qc_cutoffs: exclusions at cut-offs of 60-80% of the type median
+S14c_qc_excluded_tumours: predictions of the final pipelines for the 19 excluded tumours
+S14d_qc_test_sensitivity: test balanced accuracy with excluded test tumours added
+S14e_qc_retained_selection: final pipelines rerun with the 19 excluded tumours retained: selection compared with the published runs; retention_gap = seed-to-seed minus published-vs-retained Jaccard
+"S14f_qc_retained_test_accuracy: test balanced accuracy of the rerun and the published pipelines, on all 2,098 and on the 2,095 scored test tumours"
+"S14g_qc_retained_test_compariso: retained minus published, and quality-aware minus baseline in the rerun; stratified paired bootstrap CI and exact McNemar"
+"S15a_testdepth_accuracy: test balanced accuracy of each depth, K and classifier"
+S15b_testdepth_comparisons: depth minus unlimited: bootstrap CI and exact McNemar; primary = declared primary comparison
+S15c_testdepth_overlap: Jaccard of each depth's top K with the unlimited-depth top K
+S15d_testdepth_predictions: predicted class per test tumour for every depth pipeline
+S16a_noninferiority: post hoc non-inferiority (margin 0.01) and equivalence of the quality filter on the test sets
+"S16b_filter_class_recall: per-class recall, quality-aware minus baseline"
+S17a_cptac_classes: CPTAC tumours per mapped class; scored = at least 10 tumours
+"S17b_cptac_cohort: CPTAC cases with GDC identifiers, recorded site, diagnosis, morphology, mapped class and detected genes"
+S17c_cptac_accuracy: balanced accuracy of every TCGA-trained pipeline in CPTAC
+S17d_cptac_comparisons: paired comparisons in CPTAC (all-33-class and restricted scoring)
+S17e_cptac_class_recall: per-class recall in CPTAC
+S17f_cptac_predictions: predicted class per CPTAC tumour for every pipeline
+""
+Sheets:
+"S1_samples: 10,488 rows x 12 columns"
+"S2_cv_folds: 27,268 rows x 4 columns"
+"S3_genes: 60,660 rows x 4 columns"
+"S4_rank_pancancer_baseline: 3,001 rows x 6 columns"
+"S4_rank_pancancer_final: 3,000 rows x 6 columns"
+"S4_rank_pam50_baseline: 3,000 rows x 7 columns"
+"S4_rank_pam50_depth5: 3,000 rows x 7 columns"
+"S4_rank_pam50_final: 3,000 rows x 7 columns"
+"S4_rank_pancancer_depth5: 3,000 rows x 5 columns"
+"S4_rank_pancancer_depth8: 3,000 rows x 5 columns"
+"S4_rank_pancancer_depth10: 3,000 rows x 5 columns"
+"S5_test_pancancer_pred: 2,095 rows x 10 columns"
+S5_test_pancancer_metrics: 12 rows x 12 columns
+S5_test_pancancer_recall: 33 rows x 10 columns
+S5_test_pam50_pred: 184 rows x 13 columns
+S5_test_pam50_metrics: 22 rows x 11 columns
+S5_test_pam50_recall: 5 rows x 13 columns
+S6a_depth_gap_ci: 20 rows x 11 columns
+S6b_nogueira_phi: 27 rows x 8 columns
+S6c_nogueira_differences: 24 rows x 9 columns
+S6d_accuracy_differences: 200 rows x 17 columns
+S6e_seeds_3_vs_5: 6 rows x 14 columns
+S6f_seed_subsets: 30 rows x 6 columns
+S6g_interval_calibration: 4 rows x 3 columns
+S7a_iterations_counts: 36 rows x 6 columns
+S7b_iterations_depth_gap: 36 rows x 8 columns
+S8a_complexity_gaps: 19 rows x 9 columns
+S8b_complexity_realized: 5 rows x 5 columns
+S8c_complexity_accuracy: 80 rows x 7 columns
+S9a_borutapy_agreement: 3 rows x 7 columns
+S9b_borutapy_depth_effect: 2 rows x 5 columns
+S9c_borutapy_counts: 9 rows x 6 columns
+S10a_quality_sample_level: 6 rows x 6 columns
+S10b_quality_tcga_genes: 5 rows x 14 columns
+S10c_quality_scanb_genes: 5 rows x 9 columns
+S10d_quality_batch_samples: 2 rows x 7 columns
+S10e_quality_batch_genes: 5 rows x 13 columns
+S11a_quota_top500: 4 rows x 9 columns
+S11b_quota_comparisons: 100 rows x 8 columns
+S12a_rankings_accuracy: 300 rows x 7 columns
+S12b_rankings_comparisons: 40 rows x 9 columns
+S12c_rankings_top500: 6 rows x 5 columns
+S13a_scanb_depth_gap: 7 rows x 8 columns
+S13b_scanb_accuracy: 64 rows x 8 columns
+S13c_scanb_quality_share: 10 rows x 3 columns
+S13d_scanb_filter_accuracy: 3 rows x 8 columns
+S13e_scanb_removed_genes: 5 rows x 9 columns
+S14a_qc_rules: 3 rows x 7 columns
+S14b_qc_cutoffs: 5 rows x 3 columns
+S14c_qc_excluded_tumours: 19 rows x 13 columns
+S14d_qc_test_sensitivity: 32 rows x 8 columns
+S14e_qc_retained_selection: 6 rows x 8 columns
+S14f_qc_retained_test_accuracy: 8 rows x 7 columns
+S14g_qc_retained_test_compariso: 12 rows x 10 columns
+S15a_testdepth_accuracy: 16 rows x 4 columns
+S15b_testdepth_comparisons: 12 rows x 11 columns
+S15c_testdepth_overlap: 9 rows x 3 columns
+"S15d_testdepth_predictions: 2,095 rows x 18 columns"
+S16a_noninferiority: 10 rows x 21 columns
+S16b_filter_class_recall: 132 rows x 10 columns
+S17a_cptac_classes: 16 rows x 3 columns
+"S17b_cptac_cohort: 1,843 rows x 8 columns"
+S17c_cptac_accuracy: 44 rows x 4 columns
+S17d_cptac_comparisons: 32 rows x 12 columns
+S17e_cptac_class_recall: 12 rows x 8 columns
+"S17f_cptac_predictions: 1,843 rows x 46 columns"
