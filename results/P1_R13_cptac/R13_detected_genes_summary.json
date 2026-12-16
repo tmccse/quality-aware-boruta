@@ -1,0 +1,6 @@
+{
+  "CPTAC_median_scored_1827": 26286.0,
+  "TCGA_dev_median_all": 17169.0,
+  "TCGA_dev_median_same_12_classes": 17351.0,
+  "classes_where_CPTAC_higher": "11 of 12"
+}
