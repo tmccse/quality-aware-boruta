@@ -15,7 +15,8 @@ S4_rank_<task>_<pipeline>: final rankings fitted on all development samples (unl
 "  macro-F1 and accuracy per panel; rows 'A minus B' give paired differences, only_a_right/only_b_right"
   and the exact McNemar p.
 S5_test_<task>_recall: per-class recall per panel (column 'class'). The PAM50 test set was scored once; the
-"  pan-cancer test set was scored a second time, only for the depth comparison declared in advance (S15)."
+"  pan-cancer test set was scored a second time, only for the depth comparison declared in advance (S15),"
+"  and a third time, only for the quality-control sensitivity check with the 19 excluded tumours retained (S14e-S14g)."
 ""
 Revision tables (S6-S17); each block lists the main-text section it supports.
 S6a_depth_gap_ci: depth gap with cluster-bootstrap and t intervals; claimed = gap >= 0.05 and interval excludes 0
@@ -40,6 +41,7 @@ S9c_borutapy_counts: confirmed and tentative counts by implementation
 S10e_quality_batch_genes: flagged genes kept after centring within plate or site
 S11a_quota_top500: top-500 properties of the four pipelines (quotas x quality filter)
 S11b_quota_comparisons: paired comparisons between the four pipelines
+"S11c_filter_ranking_shift: how far the quality filter and the quotas move the Boruta top 500: seed-to-seed Jaccard, cross-pipeline Jaccard and their difference (gap) with 95% CI over folds"
 "S12a_rankings_accuracy: validation accuracy of Boruta, ANOVA F and Elastic Net rankings by fold"
 S12b_rankings_comparisons: paired comparisons at equal panel size
 "S12c_rankings_top500: stability, overlap with Boruta and quality-associated share of each top 500"
@@ -54,7 +56,7 @@ S14c_qc_excluded_tumours: predictions of the final pipelines for the 19 excluded
 S14d_qc_test_sensitivity: test balanced accuracy with excluded test tumours added
 S14e_qc_retained_selection: final pipelines rerun with the 19 excluded tumours retained: selection compared with the published runs; retention_gap = seed-to-seed minus published-vs-retained Jaccard
 "S14f_qc_retained_test_accuracy: test balanced accuracy of the rerun and the published pipelines, on all 2,098 and on the 2,095 scored test tumours"
-"S14g_qc_retained_test_compariso: retained minus published, and quality-aware minus baseline in the rerun; stratified paired bootstrap CI and exact McNemar"
+"S14g_qc_retained_comparisons: retained minus published, and quality-aware minus baseline in the rerun; stratified paired bootstrap CI and exact McNemar"
 "S15a_testdepth_accuracy: test balanced accuracy of each depth, K and classifier"
 S15b_testdepth_comparisons: depth minus unlimited: bootstrap CI and exact McNemar; primary = declared primary comparison
 S15c_testdepth_overlap: Jaccard of each depth's top K with the unlimited-depth top K
@@ -67,6 +69,9 @@ S17c_cptac_accuracy: balanced accuracy of every TCGA-trained pipeline in CPTAC
 S17d_cptac_comparisons: paired comparisons in CPTAC (all-33-class and restricted scoring)
 S17e_cptac_class_recall: per-class recall in CPTAC
 S17f_cptac_predictions: predicted class per CPTAC tumour for every pipeline
+"S17g_cptac_detected_genes: post hoc: detected genes per sample (TPM > 1), median by class, CPTAC vs TCGA development tumours, and their ratio"
+"S17h_cptac_gain_vs_shift_class: post hoc: per-class recall gain of the quality filter (final minus baseline) in the 8 high-shift and 4 low-shift classes, Spearman correlation with the shift ratio"
+"S17i_cptac_gain_vs_shift_tumour: post hoc: within-class gain, tumours above minus below the class median shift, class-balanced, bootstrap 95% CI"
 ""
 Sheets:
 "S1_samples: 10,488 rows x 12 columns"
@@ -108,6 +113,7 @@ S10d_quality_batch_samples: 2 rows x 7 columns
 S10e_quality_batch_genes: 5 rows x 13 columns
 S11a_quota_top500: 4 rows x 9 columns
 S11b_quota_comparisons: 100 rows x 8 columns
+S11c_filter_ranking_shift: 4 rows x 7 columns
 S12a_rankings_accuracy: 300 rows x 7 columns
 S12b_rankings_comparisons: 40 rows x 9 columns
 S12c_rankings_top500: 6 rows x 5 columns
@@ -122,7 +128,7 @@ S14c_qc_excluded_tumours: 19 rows x 13 columns
 S14d_qc_test_sensitivity: 32 rows x 8 columns
 S14e_qc_retained_selection: 6 rows x 8 columns
 S14f_qc_retained_test_accuracy: 8 rows x 7 columns
-S14g_qc_retained_test_compariso: 12 rows x 10 columns
+S14g_qc_retained_comparisons: 12 rows x 10 columns
 S15a_testdepth_accuracy: 16 rows x 4 columns
 S15b_testdepth_comparisons: 12 rows x 11 columns
 S15c_testdepth_overlap: 9 rows x 3 columns
@@ -135,3 +141,6 @@ S17c_cptac_accuracy: 44 rows x 4 columns
 S17d_cptac_comparisons: 32 rows x 12 columns
 S17e_cptac_class_recall: 12 rows x 8 columns
 "S17f_cptac_predictions: 1,843 rows x 46 columns"
+S17g_cptac_detected_genes: 12 rows x 5 columns
+S17h_cptac_gain_vs_shift_class: 4 rows x 19 columns
+S17i_cptac_gain_vs_shift_tumour: 4 rows x 5 columns
