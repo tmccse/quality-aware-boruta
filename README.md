@@ -38,7 +38,7 @@ Run all notebooks from the repository root: each one reads only what earlier one
 | 09 | [`09_Figures_and_results.ipynb`](09_Figures_and_results.ipynb) | Figures and values for the paper | `results/figures_paper1/` |
 | 10 | [`10_boruta_depth_effect_sample_size.ipynb`](10_boruta_depth_effect_sample_size.ipynb) | Sample size vs number of classes as the driver of the depth effect | `results/10_sample_size/` |
 
-**Revision analyses** (`P1_R*`; they use `revision/common.py`, and their designs and decision rules are recorded in [`revision/declared_rules.md`](revision/declared_rules.md) before each was run)
+**Revision analyses** (`P1_R*`; most use `revision/common.py`, and their designs and decision rules are recorded in [`revision/declared_rules.md`](revision/declared_rules.md) before each was run)
 
 | No. | Notebook | What it does | Needs | Writes to |
 | --- | --- | --- | --- | --- |
@@ -55,8 +55,9 @@ Run all notebooks from the repository root: each one reads only what earlier one
 | R06 | [`P1_R06_test_depth.ipynb`](P1_R06_test_depth.ipynb) | Depths 5, 8 and 10 on the pan-cancer locked test set (its second scoring) | 06 | `results/P1_R06_test_depth/` |
 | R13 | [`P1_R13_cptac.ipynb`](P1_R13_cptac.ipynb) | CPTAC: downloads the data and applies the TCGA-trained pipelines once | 06, R06, network | `results/P1_R13_cptac/` |
 | R14 | [`P1_R14_qc_retained.ipynb`](P1_R14_qc_retained.ipynb) | Final pipelines rerun with the 19 QC-excluded tumours retained (third scoring of the pan-cancer test set, a sensitivity check) | 06, R09 | `results/P1_R14_qc_retained/` |
+| R15 | [`P1_R15_permutation_importance.ipynb`](P1_R15_permutation_importance.ipynb) | Exports notebook 08's importance-measure check (impurity vs permutation importance) for the Supplementary Data; nothing refitted | 03, 08 | `results/P1_R15_permutation_importance/` |
 
-The table lists the revision notebooks in an order that respects these dependencies. There is no `P1_R08`: that analysis (tentative genes by depth) is reported by `P1_R01`.
+The table lists the revision notebooks in an order that respects these dependencies. There is no `P1_R08`: that analysis (tentative genes by depth) is reported by `P1_R01`. `P1_R15` only reads files saved by notebook 08 and does not use `revision/common.py`.
 
 **Supplementary Data** (runs last)
 
