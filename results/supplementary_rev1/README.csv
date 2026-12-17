@@ -26,6 +26,8 @@ S6c_nogueira_differences: paired differences in stability between depths
 "S6e_seeds_3_vs_5: three against five seeds at depths 5, 15 and unlimited"
 S6f_seed_subsets: every three-seed subset of five seeds
 S6g_interval_calibration: simulated coverage of nominal 95% intervals with five folds (see Supplementary Methods)
+"S6h_importance_gap: depth gap under impurity and permutation importance (pan-cancer fold 0, seeds 0-2, top 500; notebook 08, Check A); rule: permutation gap >= 0.05"
+"S6i_importance_accuracy: validation balanced accuracy of the forests (all 3,000 candidates) and impurity-vs-permutation top-500 agreement, depth 5 and unlimited; exported from notebook 08, Check A"
 "S7a_iterations_counts: confirmed, tentative and rejected genes by depth and iteration budget"
 S7b_iterations_depth_gap: depth gap and seed agreement by depth after 50 to 200 iterations
 S8a_complexity_gaps: gap of leaf-count and leaf-size limits against the default forest
@@ -98,6 +100,8 @@ S6d_accuracy_differences: 200 rows x 17 columns
 S6e_seeds_3_vs_5: 6 rows x 14 columns
 S6f_seed_subsets: 30 rows x 6 columns
 S6g_interval_calibration: 4 rows x 3 columns
+S6h_importance_gap: 2 rows x 7 columns
+S6i_importance_accuracy: 6 rows x 5 columns
 S7a_iterations_counts: 36 rows x 6 columns
 S7b_iterations_depth_gap: 36 rows x 8 columns
 S8a_complexity_gaps: 19 rows x 9 columns
