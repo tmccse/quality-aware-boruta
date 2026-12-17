@@ -33,8 +33,11 @@ S7b_iterations_depth_gap: depth gap and seed agreement by depth after 50 to 200 
 S8a_complexity_gaps: gap of leaf-count and leaf-size limits against the default forest
 S8b_complexity_realized: realized depth under each limit
 S8c_complexity_accuracy: validation accuracy under each limit
-S9a_borutapy_agreement: top-500 overlap of our implementation and BorutaPy 0.4.3
-S9b_borutapy_depth_effect: depth-5 against unlimited depth in each implementation
+"S8d_sample_size_depth_gap: Boruta depth gap with 637 training samples and all 33 classes, top 200 and top 500, by depth (notebook 10, check B; Sec. IV-E, Fig. 6c)"
+"S8e_realized_depth_by_n: median realized depth of 100 unrestricted trees by training-set size, 33 classes, per fold (notebook 10, check S; Fig. 6a)"
+"S8f_realized_depth_by_classes: median realized depth of 100 unrestricted trees by number of randomly drawn cancer types at 637 samples, per fold and draw (notebook 10, check C; Fig. 6b)"
+S9a_borutapy_agreement: Jaccard overlap of the genes confirmed by our implementation and by BorutaPy 0.4.3 (pan-cancer fold 0)
+"S9b_borutapy_depth_effect: Jaccard overlap of the genes confirmed at depth 5 and at unlimited depth, in each implementation"
 S9c_borutapy_counts: confirmed and tentative counts by implementation
 "S10a_quality_sample_level: within-class correlation of log10 detected genes with library size, purity and proliferation"
 "S10b_quality_tcga_genes: per fold: flagged genes, coupling-free check, library size, purity and proliferation adjustment"
@@ -107,6 +110,9 @@ S7b_iterations_depth_gap: 36 rows x 8 columns
 S8a_complexity_gaps: 19 rows x 9 columns
 S8b_complexity_realized: 5 rows x 5 columns
 S8c_complexity_accuracy: 80 rows x 7 columns
+S8d_sample_size_depth_gap: 12 rows x 6 columns
+S8e_realized_depth_by_n: 20 rows x 7 columns
+S8f_realized_depth_by_classes: 50 rows x 8 columns
 S9a_borutapy_agreement: 3 rows x 7 columns
 S9b_borutapy_depth_effect: 2 rows x 5 columns
 S9c_borutapy_counts: 9 rows x 6 columns

@@ -21,7 +21,7 @@ Section, table and equation numbers refer to the main text.
 \section{Overview}
 The file \tn{Supplementary\_Data.zip} contains the sample lists, cross-validation folds, gene categories, final gene rankings and test-set predictions behind the main text (Tables S1--S5), and the result tables of every analysis added in the revision (Tables S6--S17). They allow readers to check the splits, rebuild every gene panel, recompute the test-set and CPTAC results, and check every interval and count reported in the main text without rerunning the analysis.
 
-The zip holds this description and the same 66 tables in two forms:
+The zip holds this description and the same 75 tables in two forms:
 \begin{itemize}[leftmargin=14pt,itemsep=1pt]
 \item \tn{Supplementary\_Data.xlsx}: one workbook with a README sheet followed by one sheet per table;
 \item the same tables as CSV files, named as the sheets, plus \tn{README.csv}, for loading into analysis software.
@@ -70,8 +70,10 @@ Sheet / file & Contents & Main text\\
 \tn{S6d\_accuracy\_differences} & Fold-paired accuracy differences with bootstrap, $t$ and Nadeau--Bengio intervals & Sec.\ III-O, IV-B\\
 \tn{S6e\_seeds\_3\_vs\_5}, \tn{S6f\_seed\_subsets} & Three against five seeds; every three-seed subset of five seeds & Sec.\ IV-E\\
 \tn{S6g\_interval\_calibration} & Simulated coverage of nominal 95\% intervals with five folds & Sec.\ III-O; Suppl.\ Methods S1\\
+\tn{S6h\_importance\_gap}, \tn{S6i\_importance\_accuracy} & Depth gap under impurity and permutation importance; validation accuracy of the forests (pan-cancer fold 0) & Sec.\ III-M, IV-E\\
 \tn{S7a\_iterations\_counts}, \tn{S7b\_iterations\_depth\_gap} & Confirmed, tentative and rejected genes, and the depth gap, after 50 to 200 iterations & Sec.\ III-M, IV-E\\
 \tn{S8a--S8c\_complexity\_*} & Leaf-count and leaf-size limits: gap, realized depth and accuracy & Sec.\ III-M, IV-E\\
+\tn{S8d\_sample\_size\_depth\_gap}, \tn{S8e--S8f\_realized\_depth\_*} & Sample size against number of classes: depth gap at 637 samples with 33 classes; realized depth by training-set size and by number of classes & Sec.\ IV-E, Fig.\ 6\\
 \tn{S9a--S9c\_borutapy\_*} & Our implementation against BorutaPy 0.4.3: agreement, depth effect and counts & Sec.\ III-M, IV-E\\
 \midrule
 \multicolumn{3}{l}{\emph{Quality association, comparisons and SCAN-B (revision)}}\\
